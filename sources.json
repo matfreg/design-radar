@@ -1,4 +1,9 @@
-
 [
-  {"name": "Dezeen", "type": "portal", "feed": "https://www.dezeen.com/feed/"}
+  {"name": "Dezeen", "type": "portal", "feed": "https://www.dezeen.com/feed/"},
+  {"name": "Designboom", "type": "portal", "feed": "https://www.designboom.com/feed/"},
+  {"name": "Creative Review", "type": "portal", "feed": "https://www.creativereview.co.uk/feed/"},
+  {"name": "It's Nice That", "type": "portal", "feed": "https://www.itsnicethat.com/rss"},
+  {"name": "Eye on Design", "type": "portal", "feed": "https://eyeondesign.aiga.org/feed/"},
+  {"name": "Design Week", "type": "portal", "feed": "https://www.designweek.co.uk/feed/"},
+  {"name": "Abitare", "type": "magazine", "feed": "https://www.abitare.it/feed/"}
 ]
