@@ -1,9 +1,22 @@
 [
   {"name": "Dezeen", "type": "portal", "feed": "https://www.dezeen.com/feed/"},
   {"name": "Designboom", "type": "portal", "feed": "https://www.designboom.com/feed/"},
-  {"name": "Creative Review", "type": "portal", "feed": "https://www.creativereview.co.uk/feed/"},
-  {"name": "It's Nice That", "type": "portal", "feed": "https://www.itsnicethat.com/rss"},
-  {"name": "Eye on Design", "type": "portal", "feed": "https://eyeondesign.aiga.org/feed/"},
-  {"name": "Design Week", "type": "portal", "feed": "https://www.designweek.co.uk/feed/"},
-  {"name": "Abitare", "type": "magazine", "feed": "https://www.abitare.it/feed/"}
+  {"name": "It's Nice That", "type": "portal", "feed": "https://feeds2.feedburner.com/itsnicethat/SlXC"},
+  {"name": "Abitare", "type": "magazine", "feed": "https://www.abitare.it/feed/"},
+  {"name": "Brand New", "type": "portal", "feed": "https://www.underconsideration.com/brandnew/"},
+  {"name": "Domus", "type": "magazine", "feed": "https://www.domusweb.it/"},
+  {"name": "Wallpaper", "type": "magazine", "feed": "https://www.wallpaper.com/"},
+  {"name": "Print", "type": "magazine", "feed": "https://www.printmag.com/"},
+  {"name": "Frame", "type": "magazine", "feed": "https://www.frameweb.com/"},
+  {"name": "Collater.al", "type": "portal", "feed": "https://www.collater.al/"},
+  {"name": "AD Italia", "type": "magazine", "feed": "https://www.admagazine.com/it/"},
+  {"name": "Monocle", "type": "magazine", "feed": "https://monocle.com/"},
+  {"name": "Communication Arts", "type": "magazine", "feed": "https://www.commarts.com/"},
+  {"name": "Pentagram", "type": "studio", "feed": "https://www.pentagram.com/"},
+  {"name": "Studio Dumbar", "type": "studio", "feed": "https://www.studiodumbar.com/"},
+  {"name": "Landor", "type": "studio", "feed": "https://landor.com/"},
+  {"name": "Bureau Borsche", "type": "studio", "feed": "https://bureauborsche.com/"},
+  {"name": "KesselsKramer", "type": "studio", "feed": "https://www.kesselskramer.com/"},
+  {"name": "Interbrand", "type": "studio", "feed": "https://interbrand.com/"},
+  {"name": "Collins", "type": "studio", "feed": "https://www.collins.co/"}
 ]
