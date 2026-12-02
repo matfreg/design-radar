@@ -1,0 +1,266 @@
+[
+ {
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 328,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Landor",
+  "url": "https://landor.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 100,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Bureau Borsche",
+  "url": "https://bureauborsche.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 100,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "KesselsKramer",
+  "url": "https://www.kesselskramer.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 506,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Studio Dia",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Patryk Hardziej",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Neville Brody",
+  "url": "https://www.researchstudios.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 15,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Studio FM Milano",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Interbrand",
+  "url": "https://interbrand.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 17,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Studio Dumbar",
+  "url": "https://www.studiodumbar.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 79,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "FIONDA",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Mstudio",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Metodo",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Holbein and Partners",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Wolff Olins",
+  "url": "https://www.wolffolins.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 22,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Superunion",
+  "url": "https://www.superunion.com/",
+  "status": "errore",
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Base Design",
+  "url": "https://base-design.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Johnson Banks",
+  "url": "https://johnsonbanks.co.uk/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 86,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Experimental Jetset",
+  "url": "https://www.experimentaljetset.nl/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 1,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Sagmeister & Walsh",
+  "url": "https://sagmeisterwalsh.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 3,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Why Not Associates",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Irma Boom",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Koto",
+  "url": "https://koto.studio/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 40,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Mucho",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Leftloft",
+  "url": "https://www.leftloft.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 49,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Studio Temp",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Tassinari/Vetta",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Migliore+Servetto",
+  "url": "https://www.miglioreservetto.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Studio Azzurro",
+  "url": "https://www.studioazzurro.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Atelier Brückner",
+  "url": "https://www.atelier-brueckner.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 29,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Ralph Appelbaum Associates",
+  "url": "https://www.raa.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 12,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Gallagher & Associates",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ },
+ {
+  "name": "Space & Interaction",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-02T23:39:47.840204+00:00"
+ }
+]
