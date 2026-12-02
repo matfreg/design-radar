@@ -6,7 +6,7 @@ let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("favs") || "[]")); } catch (e) {}
 
 const $ = s => document.querySelector(s);
-const grid = $("#grid"), q = $("#q"), src = $("#src");
+const grid = $("#grid"), q = $("#q"), src = $("#src"), std = $("#std");
 const favBtn = $("#favBtn"), more = $("#more"), status = $("#status");
 
 function saveFavs() {
@@ -19,11 +19,16 @@ function fmt(d) {
 
 function filtered() {
   const t = q.value.trim().toLowerCase();
-  return items.filter(i =>
-    (!src.value || i.source === src.value) &&
-    (!onlyFavs || favs.has(i.id)) &&
-    (!t || (i.title + " " + i.summary + " " + i.source + " " + (i.tags || []).join(" ")).toLowerCase().includes(t))
-  );
+  return items.filter(i => {
+    const st = i.studios || [];
+    if (src.value && i.source !== src.value) return false;
+    if (std.value === "__any" && !st.length) return false;
+    if (std.value && std.value !== "__any" && !st.includes(std.value)) return false;
+    if (onlyFavs && !favs.has(i.id)) return false;
+    if (!t) return true;
+    const hay = (i.title + " " + i.summary + " " + i.source + " " + st.join(" ") + " " + (i.tags || []).join(" ")).toLowerCase();
+    return hay.includes(t);
+  });
 }
 
 function card(i) {
@@ -59,6 +64,18 @@ function card(i) {
 
   body.append(meta, h);
 
+  if ((i.studios || []).length) {
+    const st = document.createElement("div");
+    st.className = "studios";
+    i.studios.forEach(n => {
+      const b = document.createElement("span");
+      b.className = "badge";
+      b.textContent = "★ " + n;
+      st.append(b);
+    });
+    body.append(st);
+  }
+
   if (i.summary) {
     const p = document.createElement("p");
     p.textContent = i.summary;
@@ -88,8 +105,16 @@ function render() {
 
 function reset() { shown = PAGE; render(); }
 
+function addOption(select, value, label) {
+  const o = document.createElement("option");
+  o.value = value;
+  o.textContent = label;
+  select.append(o);
+}
+
 q.addEventListener("input", reset);
 src.addEventListener("change", reset);
+std.addEventListener("change", reset);
 favBtn.addEventListener("click", () => {
   onlyFavs = !onlyFavs;
   favBtn.classList.toggle("on", onlyFavs);
@@ -101,12 +126,9 @@ fetch("data/items.json", { cache: "no-cache" })
   .then(r => r.json())
   .then(data => {
     items = data;
-    [...new Set(items.map(i => i.source))].sort().forEach(n => {
-      const o = document.createElement("option");
-      o.value = n;
-      o.textContent = n;
-      src.append(o);
-    });
+    [...new Set(items.map(i => i.source))].sort().forEach(n => addOption(src, n, n));
+    addOption(std, "__any", "★ Solo studi seguiti");
+    [...new Set(items.flatMap(i => i.studios || []))].sort().forEach(n => addOption(std, n, n));
     render();
   })
   .catch(() => { status.textContent = "Impossibile caricare i dati."; });
