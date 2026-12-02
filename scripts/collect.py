@@ -1,14 +1,20 @@
 import json, hashlib, re, html
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse, urljoin
 import feedparser
+import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
 ITEMS = ROOT / "data" / "items.json"
 NEW = ROOT / "data" / "new_items.json"
 MAX_ITEMS = 3000
-AGENT = "design-radar/1.0 (uso personale)"
+UA = "Mozilla/5.0 (compatible; DesignRadar/1.0; personal use)"
+HEADERS = {
+    "User-Agent": UA,
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+}
 
 
 def clean(text, limit=400):
@@ -50,6 +56,32 @@ def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def get_feed(url):
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=30)
+    except Exception as ex:
+        return None, "errore di rete: " + str(ex)[:80]
+    if r.status_code != 200:
+        return None, "HTTP " + str(r.status_code)
+    return feedparser.parse(r.content), None
+
+
+def discover(url):
+    p = urlparse(url)
+    root = p.scheme + "://" + p.netloc + "/"
+    try:
+        r = requests.get(root, headers=HEADERS, timeout=30)
+    except Exception:
+        return []
+    urls = []
+    tags = re.findall(r'<link[^>]+type=["\']application/(?:rss|atom)\+xml["\'][^>]*>', r.text, re.I)
+    for tag in tags:
+        m = re.search(r'href=["\']([^"\']+)', tag)
+        if m:
+            urls.append(urljoin(root, html.unescape(m.group(1))))
+    return urls
+
+
 def main():
     sources = load(SOURCES, [])
     if not sources:
@@ -61,12 +93,24 @@ def main():
     new = []
 
     for src in sources:
-        feed = feedparser.parse(src["feed"], agent=AGENT)
-        if not feed.entries:
-            print(f"ATTENZIONE: nessun contenuto da {src['name']} ({src['feed']})")
+        parsed, err = get_feed(src["feed"])
+        if not parsed or not parsed.entries:
+            print("ATTENZIONE: " + src["name"] + " non risponde (" + (err or "feed vuoto") + "). Cerco il feed in automatico...")
+            parsed = None
+            for alt in discover(src["feed"]):
+                if alt == src["feed"]:
+                    continue
+                p2, e2 = get_feed(alt)
+                if p2 and p2.entries:
+                    print("   TROVATO feed alternativo per " + src["name"] + ": " + alt)
+                    parsed = p2
+                    break
+        if not parsed or not parsed.entries:
+            print("ATTENZIONE: nessun contenuto da " + src["name"])
             continue
+
         count = 0
-        for e in feed.entries:
+        for e in parsed.entries:
             link = e.get("link")
             if not link:
                 continue
@@ -86,12 +130,12 @@ def main():
                 "tags": [],
             })
             count += 1
-        print(f"{src['name']}: {count} nuovi")
+        print(src["name"] + ": " + str(count) + " nuovi")
 
     items = sorted(new + items, key=lambda i: i["date"], reverse=True)[:MAX_ITEMS]
     save(ITEMS, items)
     save(NEW, new)
-    print(f"Totale nuovi: {len(new)} | Totale archivio: {len(items)}")
+    print("Totale nuovi: " + str(len(new)) + " | Totale archivio: " + str(len(items)))
 
 
 main()
