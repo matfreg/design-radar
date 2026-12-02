@@ -7,6 +7,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
+WATCH = ROOT / "watchlist.json"
 ITEMS = ROOT / "data" / "items.json"
 NEW = ROOT / "data" / "new_items.json"
 MAX_ITEMS = 3000
@@ -82,8 +83,28 @@ def discover(url):
     return urls
 
 
+def load_watchlist():
+    result = []
+    for w in load(WATCH, []):
+        pats = [re.compile(r"(?<!\w)" + re.escape(a) + r"(?!\w)", re.I) for a in w.get("aliases", [w["name"]])]
+        result.append((w["name"], pats))
+    return result
+
+
+def match_studios(text, watch):
+    return [name for name, pats in watch if any(p.search(text) for p in pats)]
+
+
+def full_text(entry):
+    parts = [entry.get("title", ""), entry.get("summary", "")]
+    parts += [c.get("value", "") for c in entry.get("content", []) or []]
+    parts += [t.get("term", "") for t in entry.get("tags", []) or []]
+    return clean(" ".join(parts), 30000)
+
+
 def main():
     sources = load(SOURCES, [])
+    watch = load_watchlist()
     if not sources:
         print("sources.json è vuoto: niente da raccogliere.")
         save(NEW, [])
@@ -128,14 +149,23 @@ def main():
                 "summary": clean(e.get("summary") or "", 400),
                 "image": find_image(e),
                 "tags": [],
+                "studios": match_studios(full_text(e), watch),
             })
             count += 1
         print(src["name"] + ": " + str(count) + " nuovi")
 
+    for i in items:
+        if "studios" not in i:
+            i["studios"] = match_studios(i["title"] + " " + i.get("summary", ""), watch)
+
     items = sorted(new + items, key=lambda i: i["date"], reverse=True)[:MAX_ITEMS]
     save(ITEMS, items)
     save(NEW, new)
+    followed = [i for i in new if i["studios"]]
     print("Totale nuovi: " + str(len(new)) + " | Totale archivio: " + str(len(items)))
+    print("Nuovi con studi seguiti: " + str(len(followed)))
+    for i in followed:
+        print("  * " + ", ".join(i["studios"]) + " -> " + i["title"][:70])
 
 
 main()
