@@ -31,6 +31,8 @@ main{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:
 .card p{margin:0;font-size:14px;color:var(--muted)}
 .fav{margin-top:auto;align-self:flex-start;padding:4px 12px}
 #status{text-align:center;color:var(--muted);margin:16px}
+.studios{display:flex;flex-wrap:wrap;gap:4px}
+.badge{font-size:12px;background:var(--accent);color:#fff;border-radius:999px;padding:2px 8px}
 #more{display:block;margin:8px auto 24px}
 </style>
 </head>
@@ -40,6 +42,7 @@ main{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:
   <div class="controls">
     <input id="q" type="search" placeholder="Cerca…">
     <select id="src"><option value="">Tutte le fonti</option></select>
+    <select id="std"><option value="">Tutti gli studi</option></select>
     <button id="favBtn">♥ Preferiti</button>
   </div>
 </header>
