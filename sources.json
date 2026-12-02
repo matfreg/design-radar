@@ -7,12 +7,9 @@
   {"name": "Print", "type": "magazine", "feed": "https://www.printmag.com/feed/"},
   {"name": "AD Italia", "type": "magazine", "feed": "https://www.admagazine.com/feed/rss"},
   {"name": "Monocle", "type": "magazine", "feed": "https://monocle.com/feed/"},
-  {"name": "Creative Boom", "type": "portal", "feed": "https://www.creativeboom.com/"},
-  {"name": "Design Milk", "type": "portal", "feed": "https://design-milk.com/"},
-  {"name": "Fubiz", "type": "portal", "feed": "https://www.fubiz.net/"},
-  {"name": "ArchDaily", "type": "portal", "feed": "https://www.archdaily.com/"},
-  {"name": "The Dieline", "type": "portal", "feed": "https://thedieline.com/"},
-  {"name": "Slanted", "type": "portal", "feed": "https://www.slanted.de/"},
-  {"name": "Yellowtrace", "type": "portal", "feed": "https://www.yellowtrace.com.au/"},
-  {"name": "Eye on Design", "type": "portal", "feed": "https://eyeondesign.aiga.org/"}
+  {"name": "Creative Boom", "type": "portal", "feed": "https://www.creativeboom.com/feed/"},
+  {"name": "Fubiz", "type": "portal", "feed": "https://www.fubiz.net/feed/"},
+  {"name": "ArchDaily", "type": "portal", "feed": "https://www.archdaily.com/feed"},
+  {"name": "The Dieline", "type": "portal", "feed": "https://thedieline.com/feed/"},
+  {"name": "Slanted", "type": "portal", "feed": "https://www.slanted.de/feed/"}
 ]
