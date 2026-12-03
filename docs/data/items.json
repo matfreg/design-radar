@@ -1,5 +1,53 @@
 [
  {
+  "id": "bc9a64b0c305dbe9",
+  "source": "AD Italia",
+  "source_type": "magazine",
+  "title": "Restaurantes en CDMX: los mejores para comer y disfrutar del diseño",
+  "link": "https://www.admagazine.com/articulos/restaurantes-en-cdmx-que-debes-visitar",
+  "date": "2026-12-03T01:42:58+00:00",
+  "summary": "De interiores cuidadosamente diseñados a propuestas culinarias que sorprenden, estos son los lugares favoritos de AD para descubrir la Ciudad de México a través de sus mesas.",
+  "image": "https://media.admagazine.com/photos/6b10c22a57042bab83f0ce84/master/pass/Copia%20de%20M002.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "5d97040c87146f40",
+  "source": "AD Italia",
+  "source_type": "magazine",
+  "title": "Cestería mexicana: 10 piezas artesanales de fibras naturales y diseño",
+  "link": "https://www.admagazine.com/galerias/cesteria-mexicana-piezas-de-diseno",
+  "date": "2026-12-03T00:48:37+00:00",
+  "summary": "El verdadero lujo en el interiorismo actual radica en rodearnos de objetos con alma, historia y una conexión tangible con la tierra. A través de técnicas heredadas por generaciones, la cestería mexicana transforma las fibras naturales en piezas escultóricas y funcionales que aportan calidez a cualquier espacio.",
+  "image": "https://media.admagazine.com/photos/62f6b919a5db46dcfdfe9ba8/master/pass/NicoleHollis_ElDorado_YogaTerrace_085.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "435608dee3f7ce36",
+  "source": "Monocle",
+  "source_type": "magazine",
+  "title": "Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture",
+  "link": "https://monocle.com/affairs/peter-magyar-hungary-culture-funding-reform/",
+  "date": "2026-12-03T00:01:00+00:00",
+  "summary": "Péter Magyar promises to bring artists more freedom after 16 years of culture wars under Viktor Orbán. But will the new government’s proposed legislation bring real change? The post Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture appeared first on Monocle .",
+  "image": "https://monocle.com/wp-content/uploads/2026/12/HR_DSF2487_CROP_.jpg?w=973&#038;resize=973%2C730",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "883291ba9dd7d13d",
+  "source": "Monocle",
+  "source_type": "magazine",
+  "title": "Monocle’s most-read stories of 2026",
+  "link": "https://monocle.com/culture/media-industry/monocles-most-read-stories-of-2026/",
+  "date": "2026-12-03T00:01:00+00:00",
+  "summary": "From the world’s most liveable cities to the bridges, bookshops and coffee bars worth crossing the globe for, these are the 10 most popular articles of the year. The post Monocle’s most-read stories of 2026 appeared first on Monocle .",
+  "image": "https://monocle.com/wp-content/uploads/2026/06/00THUMB_QoL.gif?resize=1280%2C960",
+  "tags": [],
+  "studios": []
+ },
+ {
   "id": "c6dc585463736778",
   "source": "Bureau Borsche",
   "source_type": "studio",
@@ -462,6 +510,18 @@
   "date": "2026-12-02T19:10:39+00:00",
   "summary": "the building features a serrated glass and anodized aluminum facade modeled on a ship’s bow and an open street-level stone colonnade linking three central streets. The post PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters appeared first on designboom | architecture & design magazine .",
   "image": "https://www.designboom.com/wp-content/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-700-1-500x400-22b08q85r506.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "e6041198c96aae6f",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "MRCA Patio Apartment / Rodrigo Nuñez Arquitectos",
+  "link": "https://www.archdaily.com/1189489/mrca-patio-apartment-rodrigo-nunez-arquitectos",
+  "date": "2026-12-02T19:00:00+00:00",
+  "summary": "The project is located in a former commercial space within a residential building constructed in 1950 in Madrid's Chamberí neighbourhood. For decades, the premises were occupied by a plumbing business.",
+  "image": null,
   "tags": [],
   "studios": []
  },
