@@ -4,13 +4,15 @@ from pathlib import Path
 from urllib.parse import urlparse, urljoin
 import feedparser
 import requests
+from topics import classify
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
 WATCH = ROOT / "watchlist.json"
+DISC = ROOT / "data" / "discovered.json"
 ITEMS = ROOT / "data" / "items.json"
 NEW = ROOT / "data" / "new_items.json"
-MAX_ITEMS = 3000
+MAX_OTHER = 3000
 UA = "Mozilla/5.0 (compatible; DesignRadar/1.0; personal use)"
 HEADERS = {
     "User-Agent": UA,
@@ -83,11 +85,20 @@ def discover(url):
     return urls
 
 
+def compile_aliases(aliases):
+    return [re.compile(r"(?<!\w)" + re.escape(a) + r"(?!\w)", re.I) for a in aliases]
+
+
 def load_watchlist():
-    result = []
+    result, seen = [], set()
     for w in load(WATCH, []):
-        pats = [re.compile(r"(?<!\w)" + re.escape(a) + r"(?!\w)", re.I) for a in w.get("aliases", [w["name"]])]
-        result.append((w["name"], pats))
+        result.append((w["name"], compile_aliases(w.get("aliases") or [w["name"]])))
+        seen.add(w["name"])
+    for d in load(DISC, []):
+        n = d.get("name")
+        if n and n not in seen:
+            result.append((n, compile_aliases([n])))
+            seen.add(n)
     return result
 
 
@@ -102,6 +113,18 @@ def full_text(entry):
     return clean(" ".join(parts), 30000)
 
 
+def trim(items):
+    items = sorted(items, key=lambda i: i["date"], reverse=True)
+    out, others = [], 0
+    for i in items:
+        if i.get("source_type") == "studio":
+            out.append(i)
+        elif others < MAX_OTHER:
+            out.append(i)
+            others += 1
+    return out
+
+
 def main():
     sources = load(SOURCES, [])
     watch = load_watchlist()
@@ -109,6 +132,7 @@ def main():
         print("sources.json è vuoto: niente da raccogliere.")
         save(NEW, [])
         return
+    types = {s["name"]: s.get("type", "") for s in sources}
     items = load(ITEMS, [])
     known = {i["id"] for i in items}
     new = []
@@ -139,6 +163,7 @@ def main():
             if item_id in known:
                 continue
             known.add(item_id)
+            text = full_text(e)
             new.append({
                 "id": item_id,
                 "source": src["name"],
@@ -149,16 +174,21 @@ def main():
                 "summary": clean(e.get("summary") or "", 400),
                 "image": find_image(e),
                 "tags": [],
-                "studios": match_studios(full_text(e), watch),
+                "studios": match_studios(text, watch),
+                "topics": classify(text),
             })
             count += 1
         print(src["name"] + ": " + str(count) + " nuovi")
 
     for i in items:
+        if i.get("source") in types and i.get("source_type") != "studio":
+            i["source_type"] = types[i["source"]]
         if "studios" not in i:
             i["studios"] = match_studios(i["title"] + " " + i.get("summary", ""), watch)
+        if "topics" not in i:
+            i["topics"] = classify(i["title"] + " " + i.get("summary", ""))
 
-    items = sorted(new + items, key=lambda i: i["date"], reverse=True)[:MAX_ITEMS]
+    items = trim(new + items)
     save(ITEMS, items)
     save(NEW, new)
     followed = [i for i in new if i["studios"]]
