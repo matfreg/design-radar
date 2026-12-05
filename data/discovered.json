@@ -1,20 +1,645 @@
 [
-  {"name": "KINN Studio", "kind": "studio", "url": "https://kinnstudio.dk/", "city": "", "country": "Danimarca", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Laura Bello Studio", "kind": "studio", "url": "https://www.laurabellostudio.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Atelier DE_VISION", "kind": "studio", "url": "https://de-vision.hu/", "city": "", "country": "Ungheria", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Visch Scenography Design", "kind": "studio", "url": "https://visch.space/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "studio neospektiv", "kind": "studio", "url": "https://neospektiv.de/", "city": "", "country": "Germania", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Hiruki Studio", "kind": "studio", "url": "https://hirukistudio.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Studio ITS", "kind": "studio", "url": "https://studioits.ch/", "city": "", "country": "Svizzera", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Museographia", "kind": "studio", "url": "https://www.museographia.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "UXUI", "kind": "studio", "url": "https://uxui.ee/", "city": "", "country": "Estonia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "PUOI Studio", "kind": "studio", "url": "https://puoistudio.nl/", "city": "", "country": "Paesi Bassi", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Little Studio", "kind": "studio", "url": "https://little.studio/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "MOST", "kind": "studio", "url": "https://www.themost.it/", "city": "", "country": "Italia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Emmaboshi studio", "kind": "studio", "url": "https://emmaboshi.net/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Design Studio Milano", "kind": "studio", "url": "https://designstudiomilano.com/", "city": "Milano", "country": "Italia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "VANTA", "kind": "studio", "url": "https://digitalvanta.com/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Tüpokompanii", "kind": "studio", "url": "https://www.typokompanii.com/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Overtype Foundry", "kind": "studio", "url": "https://www.overtypefoundry.com/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
-  {"name": "Obrysy Type Studio", "kind": "studio", "url": "https://obrysy.xyz/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"}
+ {
+  "name": "KINN Studio",
+  "kind": "studio",
+  "url": "https://kinnstudio.dk/",
+  "city": "",
+  "country": "Danimarca",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Laura Bello Studio",
+  "kind": "studio",
+  "url": "https://www.laurabellostudio.com/",
+  "city": "Padova",
+  "country": "Italia",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Atelier DE_VISION",
+  "kind": "studio",
+  "url": "https://de-vision.hu/",
+  "city": "",
+  "country": "Ungheria",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Visch Scenography Design",
+  "kind": "studio",
+  "url": "https://visch.space/",
+  "city": "Basilea / Zurigo",
+  "country": "Svizzera",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "studio neospektiv",
+  "kind": "studio",
+  "url": "https://neospektiv.de/",
+  "city": "",
+  "country": "Germania",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Hiruki Studio",
+  "kind": "studio",
+  "url": "https://hirukistudio.com/",
+  "city": "Donostia-San Sebastián",
+  "country": "Spagna",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Studio ITS",
+  "kind": "studio",
+  "url": "https://studioits.ch/",
+  "city": "",
+  "country": "Svizzera",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Museographia",
+  "kind": "studio",
+  "url": "https://www.museographia.com/",
+  "city": "Siviglia",
+  "country": "Spagna",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "UXUI",
+  "kind": "studio",
+  "url": "https://uxui.ee/",
+  "city": "",
+  "country": "Estonia",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "PUOI Studio",
+  "kind": "studio",
+  "url": "https://puoistudio.nl/",
+  "city": "",
+  "country": "Paesi Bassi",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Little Studio",
+  "kind": "studio",
+  "url": "https://little.studio/",
+  "city": "",
+  "country": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "MOST",
+  "kind": "studio",
+  "url": "https://www.themost.it/",
+  "city": "",
+  "country": "Italia",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Emmaboshi studio",
+  "kind": "studio",
+  "url": "https://emmaboshi.net/",
+  "city": "",
+  "country": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Design Studio Milano",
+  "kind": "studio",
+  "url": "https://designstudiomilano.com/",
+  "city": "Milano",
+  "country": "Italia",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "VANTA",
+  "kind": "studio",
+  "url": "https://digitalvanta.com/",
+  "city": "",
+  "country": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Tüpokompanii",
+  "kind": "studio",
+  "url": "https://www.typokompanii.com/",
+  "city": "",
+  "country": "Estonia",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Overtype Foundry",
+  "kind": "studio",
+  "url": "https://www.overtypefoundry.com/",
+  "city": "",
+  "country": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "Obrysy Type Studio",
+  "kind": "studio",
+  "url": "https://obrysy.xyz/",
+  "city": "",
+  "country": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "query": "ricostruito dal log"
+ },
+ {
+  "name": "MULU OFFICE",
+  "kind": "studio",
+  "url": "https://muluoffice.online/",
+  "city": "New Taipei City",
+  "country": "Taiwan",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Piccolo studio di editoria e book design fondato da due artisti visivi, che sperimenta su come trasformare le immagini in pagine e ha pubblicato nel 2025 un libro fotografico sul Tokyo Art Book Fair.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Sparks Edition",
+  "kind": "studio",
+  "url": "https://sparksedition.com/",
+  "city": "Seoul",
+  "country": "Corea del Sud",
+  "topics": [
+   "graphic",
+   "editorial",
+   "branding"
+  ],
+  "note": "Studio di graphic design e arte con un ampio portfolio di libri d'artista, fumetti, riviste e album, con progetti per autori coreani indipendenti.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Soi Books Studio",
+  "kind": "studio",
+  "url": "https://www.soibooks.com/",
+  "city": "Bangkok",
+  "country": "Thailandia",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio di editoria e book design che segue sviluppo editoriale, progetto e produzione, dal fotolibro di strada a serie A6 su artisti indipendenti, fino a un titolo per Rizzoli Universe nel 2025.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Gráfion Estúdio Editorial",
+  "kind": "studio",
+  "url": "https://www.grafion.com.br/",
+  "city": "Belo Horizonte",
+  "country": "Brasile",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio brasiliano specializzato in design di libri, che cura progetto grafico, copertina, impaginazione e produzione, con un portfolio che mescola libri letterari, scientifici e cataloghi.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Studio Polpo",
+  "kind": "studio",
+  "url": "https://www.studiopolpo.it/",
+  "city": "Roma",
+  "country": "Italia",
+  "topics": [
+   "editorial",
+   "branding",
+   "motion"
+  ],
+  "note": "Collettivo romano di liberi professionisti che unisce grafica editoriale (libri, riviste, cataloghi d'arte, copertine) a identità visiva e motion design.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "PPLB Studio",
+  "kind": "studio",
+  "url": "https://www.pepelabproject.com/",
+  "city": "Toscana",
+  "country": "Italia",
+  "topics": [
+   "editorial",
+   "branding",
+   "graphic"
+  ],
+  "note": "Piccola realtà toscana che realizza cataloghi d'arte e libri fotografici con tecniche artigianali come collage, rilegature a mano e serigrafia.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Angelgrafico",
+  "kind": "studio",
+  "url": "https://angelgrafico.com/",
+  "city": "Alaquàs (Valencia)",
+  "country": "Spagna",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio valenciano di design editoriale per libri, riviste, cataloghi di mostre e brochure, con un portfolio di progetti culturali locali.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Francesca Ricci",
+  "kind": "designer",
+  "url": "https://www.riccifrancesca.it/",
+  "city": "Torino",
+  "country": "Italia",
+  "topics": [
+   "editorial",
+   "typography"
+  ],
+  "note": "Grafica impaginatrice freelance a Torino che lavora con editori e autori indipendenti su libri, riviste e cataloghi, dalla griglia e dalla scelta dei caratteri fino al file per la stampa.",
+  "found": "2026-12-05",
+  "query": "editorial design: libri, riviste, pubblicazioni e zine"
+ },
+ {
+  "name": "Rufai Oyinkansola (Oyin)",
+  "kind": "designer",
+  "url": "https://www.oyin.design/",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Designer indipendente che lavora su strategia di brand, identità visiva e linee guida, con un portfolio presentato come un programma in atti e diversi progetti nuovi in arrivo.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Studio San",
+  "kind": "studio",
+  "url": "https://wearestudiosan.com/",
+  "city": "Seoul",
+  "country": "Corea del Sud",
+  "topics": [
+   "branding",
+   "exhibition",
+   "motion"
+  ],
+  "note": "Studio indipendente che collega il sistema di brand alle immagini di campagna, film ed esposizioni, mantenendo la stessa cura da una bustina monodose a una parete espositiva.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Roseshaker",
+  "kind": "studio",
+  "url": "https://roseshaker.com/",
+  "city": "Seoul",
+  "country": "Corea del Sud",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio creativo indipendente che unisce strategia di brand, identità visiva, packaging e art direction per clienti globali, con un sito aggiornato al 2026.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Lanza Studio",
+  "kind": "studio",
+  "url": "https://www.lanza.studio/",
+  "city": "Città del Messico",
+  "country": "Messico",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio indipendente di branding e packaging, con un portfolio di identità visive per progetti come Tokri, Baus e Taquería La Modelo, e clienti in tutto il mondo.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Laborlimae",
+  "kind": "studio",
+  "url": "https://www.laborlimae.biz/",
+  "city": "Vicenza",
+  "country": "Italia",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio di brand design fondato da Elisa Longato, che costruisce identità visive e strategie per startup e PMI, partendo sempre dall'analisi del brand e del contesto competitivo.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "AVNE Studio",
+  "kind": "studio",
+  "url": "https://avnestudio.com/",
+  "city": "Italia (sede non specificata)",
+  "country": "Italia",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio indipendente guidato dai fondatori che prende pochi progetti alla volta, tra identità di brand, campagne e siti web su misura per brand, artisti e hospitality.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Courtney Kim Studio",
+  "kind": "studio",
+  "url": "https://www.courtneykimstudio.com/",
+  "city": "Melbourne",
+  "country": "Australia",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio di brand identity e packaging per brand lifestyle, beauty e wellness, con un portfolio che spazia da pasticcerie a caffè specialty e brand scientifici.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Ambi Criativa",
+  "kind": "studio",
+  "url": "https://www.ambicriativa.com.br/",
+  "city": "San Paolo",
+  "country": "Brasile",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio indipendente di design strategico fondato da tre socie, che unisce branding, design editoriale e UX/UI con scelte visive sempre motivate dalla strategia.",
+  "found": "2026-12-05",
+  "query": "branding e brand identity"
+ },
+ {
+  "name": "Andrea Simeoni",
+  "kind": "designer",
+  "url": "https://www.andreasimeoni.studio/",
+  "city": "Santa Lucia di Piave (TV)",
+  "country": "Italia",
+  "topics": [
+   "uxui",
+   "graphic"
+  ],
+  "note": "Designer indipendente che porta nell'UI/UX e nel web design su misura una ricerca visiva e artistica, a metà tra design e codice.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Independent Designers",
+  "kind": "studio",
+  "url": "https://independentdesigners.it/",
+  "city": "Torino",
+  "country": "Italia",
+  "topics": [
+   "uxui"
+  ],
+  "note": "Collettivo di professionisti indipendenti che lavora da remoto, dalla UX review alla progettazione di interfacce fino ai prodotti digitali.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Bento Graphics",
+  "kind": "studio",
+  "url": "https://bentographics.com/",
+  "city": "Tokyo",
+  "country": "Giappone",
+  "topics": [
+   "branding",
+   "uxui",
+   "graphic"
+  ],
+  "note": "Studio bilingue di Tokyo che unisce identità visiva, illustrazione e UI/UX, con casi studio per aziende tecnologiche e di robotica e AI.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Marcelo Henrique",
+  "kind": "designer",
+  "url": "https://marcelohenrique.com.br/",
+  "city": "Rio de Janeiro",
+  "country": "Brasile",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio individuale di Rio che tiene insieme identità visiva, design editoriale, UI/UX e siti web sotto un unico linguaggio grafico.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "4080 Studio",
+  "kind": "studio",
+  "url": "https://4080studio.com/",
+  "city": "Uttarakhand",
+  "country": "India",
+  "topics": [
+   "branding",
+   "uxui"
+  ],
+  "note": "Piccolo studio fondato nel 2023 che progetta e costruisce internamente brand identity, siti e prodotti digitali, lontano dai poli di design indiani più noti.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Estrela Studio",
+  "kind": "studio",
+  "url": "https://estrela.studio/",
+  "city": "Città del Capo",
+  "country": "Sudafrica",
+  "topics": [
+   "branding",
+   "uxui"
+  ],
+  "note": "Studio digitale con radici a Vienna e Città del Capo che unisce product design UX/UI e branding su misura per aziende tech e fintech.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Contra Studio",
+  "kind": "studio",
+  "url": "https://www.studiocontra.co/",
+  "city": "Bogotá",
+  "country": "Colombia",
+  "topics": [
+   "uxui",
+   "branding"
+  ],
+  "note": "Studio di design e tecnologia che lavora dall'America Latina su siti, piattaforme e design system per brand che competono a livello internazionale.",
+  "found": "2026-12-05",
+  "query": "UX/UI, interaction design e prodotti digitali con forte identità grafica"
+ },
+ {
+  "name": "Eye Magazine",
+  "kind": "rivista",
+  "url": "https://www.eyemagazine.com/",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "topics": [
+   "graphic",
+   "typography",
+   "editorial",
+   "branding"
+  ],
+  "note": "Rivista trimestrale di critica, storia e cultura visiva del graphic design, con recensioni di libri e saggi. Ha anche un blog online.",
+  "found": "2026-12-05",
+  "query": "riviste: Europa (Italia esclusa)"
+ },
+ {
+  "name": "TYPE01",
+  "kind": "rivista",
+  "url": "https://type-01.com/",
+  "city": "",
+  "country": "Regno Unito",
+  "topics": [
+   "type",
+   "typography",
+   "branding",
+   "graphic",
+   "motion"
+  ],
+  "note": "Magazine online del Regno Unito centrato sul type design. Copre anche branding, grafica, digitale, motion e 3D. Pubblica la rivista cartacea TYPEONE.",
+  "found": "2026-12-05",
+  "query": "riviste: Europa (Italia esclusa)"
+ },
+ {
+  "name": "Grafikmagazin",
+  "kind": "rivista",
+  "url": "https://grafikmagazin.de/",
+  "city": "Monaco di Baviera",
+  "country": "Germania",
+  "topics": [
+   "graphic",
+   "typography",
+   "branding",
+   "editorial"
+  ],
+  "note": "Rivista tedesca bimestrale di comunicazione visiva (grafica, illustrazione, corporate design, tipografia, carta e stampa). Esiste anche una versione ePaper in inglese.",
+  "found": "2026-12-05",
+  "query": "riviste: Europa (Italia esclusa)"
+ },
+ {
+  "name": "Graphéine – Magazine",
+  "kind": "rivista",
+  "url": "https://grapheine.com/",
+  "city": "Parigi",
+  "country": "Francia",
+  "topics": [
+   "graphic",
+   "branding",
+   "typography"
+  ],
+  "note": "Sezione magazine dell'agenzia di branding Graphéine, con articoli recenti (2026) su storia del graphic design, tipografia, identità e design sociale.",
+  "found": "2026-12-05",
+  "query": "riviste: Europa (Italia esclusa)"
+ },
+ {
+  "name": "ICON Magazine",
+  "kind": "rivista",
+  "url": "https://www.iconeye.com/",
+  "city": "Londra",
+  "country": "Regno Unito",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "Rivista di design e architettura con selezioni di mostre di design in Europa. La parte grafica è marginale.",
+  "found": "2026-12-05",
+  "query": "riviste: Europa (Italia esclusa)"
+ }
 ]
