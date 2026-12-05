@@ -1,15 +1,15 @@
 [
-  {"name": "Dezeen", "type": "portal", "feed": "https://www.dezeen.com/feed/"},
+ {"name": "Dezeen", "type": "portal", "feed": "https://www.dezeen.com/feed/"},
   {"name": "Designboom", "type": "portal", "feed": "https://www.designboom.com/feed/"},
-  {"name": "It's Nice That", "type": "portal", "feed": "https://feeds2.feedburner.com/itsnicethat/SlXC"},
+  {"name": "It's Nice That", "type": "graphic", "feed": "https://feeds2.feedburner.com/itsnicethat/SlXC"},
   {"name": "Abitare", "type": "magazine", "feed": "https://www.abitare.it/feed/"},
   {"name": "Wallpaper", "type": "magazine", "feed": "https://www.wallpaper.com/feeds.xml"},
-  {"name": "Print", "type": "magazine", "feed": "https://www.printmag.com/feed/"},
+  {"name": "Print", "type": "graphic", "feed": "https://www.printmag.com/feed/"},
   {"name": "AD Italia", "type": "magazine", "feed": "https://www.admagazine.com/feed/rss"},
   {"name": "Monocle", "type": "magazine", "feed": "https://monocle.com/feed/"},
-  {"name": "Creative Boom", "type": "portal", "feed": "https://www.creativeboom.com/feed/"},
-  {"name": "Fubiz", "type": "portal", "feed": "https://www.fubiz.net/feed/"},
+  {"name": "Creative Boom", "type": "graphic", "feed": "https://www.creativeboom.com/feed/"},
+  {"name": "Fubiz", "type": "graphic", "feed": "https://www.fubiz.net/feed/"},
   {"name": "ArchDaily", "type": "portal", "feed": "https://www.archdaily.com/feed"},
-  {"name": "The Dieline", "type": "portal", "feed": "https://thedieline.com/feed/"},
-  {"name": "Slanted", "type": "portal", "feed": "https://www.slanted.de/feed/"}
+  {"name": "The Dieline", "type": "graphic", "feed": "https://thedieline.com/feed/"},
+  {"name": "Slanted", "type": "graphic", "feed": "https://www.slanted.de/feed/"}
 ]
