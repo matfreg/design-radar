@@ -1,5 +1,41 @@
 [
  {
+  "id": "182b9f920830f6d1",
+  "source": "Dezeen",
+  "source_type": "portal",
+  "title": "This week Pantone revealed its Colour of the Year",
+  "link": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+  "date": "2026-12-05T06:00:00+00:00",
+  "summary": "This week on Dezeen, we revealed Pantone's Colour of the Year for 2027 – a watery turqoise called Aqua Splash. The post This week Pantone revealed its Colour of the Year appeared first on Dezeen .",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "ca16ff5ab9dee51f",
+  "source": "Wallpaper",
+  "source_type": "magazine",
+  "title": "Dive into a Copenhagen bathhouse, where high architectural drama meets soothing waters",
+  "link": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark",
+  "date": "2026-12-05T05:00:00+00:00",
+  "summary": "Water Culture House KAI, a new Copenhagen bathhouse designed by Kengo Kuma, launches with a bang in the Danish capital",
+  "image": "https://cdn.mos.cms.futurecdn.net/kDRT2kuam7K2E4jpKdETHd-1920-80.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "7962281342979b7a",
+  "source": "Designboom",
+  "source_type": "portal",
+  "title": "grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood",
+  "link": "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse/",
+  "date": "2026-12-05T01:04:48+00:00",
+  "summary": "historic bathhouse architecture is reinterpreted through geometric tilework, sculptural arches, and a miami-inspired color palette. The post grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood appeared first on designboom | architecture & design magazine .",
+  "image": "https://www.designboom.com/wp-content/uploads/2026/12/grotto-baths-bathhouse-wynwood-miami-designboom-700-500x400-22b08q85r224.jpg",
+  "tags": [],
+  "studios": []
+ },
+ {
   "id": "5e55ff9edc4a9f21",
   "source": "Designboom",
   "source_type": "portal",
@@ -20,6 +56,30 @@
   "date": "2026-12-05T00:01:00+00:00",
   "summary": "I have a contact – I believe far too hectic to read this column – who is amazing at making dinner plans. And cancelling them too. A catch-up was in the diary this week but, on the morning of our planned rendezvous, there was an all-too-familiar WhatsApp silence. I let it slide until 15.00, then […] The post From cancelled plans to forgotten fashion rules, a dash of spontaneity brings life its colo",
   "image": "https://monocle.com/wp-content/uploads/2026/12/Newsletter_04122025_Column_EDITED.png?w=730&#038;resize=730%2C730",
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "80a634790b3f6f79",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "KAI - Water Culture House / Kengo Kuma and Associates",
+  "link": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+  "date": "2026-12-05T00:00:00+00:00",
+  "summary": "\"KAI,\" the new Water Culture House with a harbor bath at Paper Island, is to highlight the significance of water in the history, culture, and vibrant urban life in Copenhagen . The harbor is the gate that contributed greatly to the city's development. The waterfront has become the foreground and the background for major cultural facilities and the quality open public area that defines the urban li",
+  "image": null,
+  "tags": [],
+  "studios": []
+ },
+ {
+  "id": "ef90f17dced58e9e",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "La Huella House / MARTORANA Arquitectura",
+  "link": "https://www.archdaily.com/1189810/la-huella-house-martorana-arquitectura",
+  "date": "2026-12-04T19:00:00+00:00",
+  "summary": "The house is located in La Huella, an open residential development on the outskirts of Bahía Blanca that proposes a way of living integrated with nature and respectful of the environment. The landscape is that of the city's edge: a vast grassland with a low horizon and the urban silhouette outlined in the distance.",
+  "image": null,
   "tags": [],
   "studios": []
  },
