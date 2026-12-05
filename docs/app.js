@@ -1,23 +1,30 @@
 const PAGE = 40;
 let items = [];
 let studios = [];
+let srcMeta = [];
 let shown = PAGE;
 let onlyFavs = false;
 let relOnly = true;
+let view = "feed";
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("favs") || "[]")); } catch (e) {}
 
 const $ = s => document.querySelector(s);
-const grid = $("#grid"), q = $("#q"), cat = $("#cat"), src = $("#src"), std = $("#std");
-const favBtn = $("#favBtn"), relBtn = $("#relBtn"), more = $("#more"), status = $("#status");
-const controls = document.querySelector(".controls");
-const tabs = { feed: $("#tabFeed"), studi: $("#tabStudi"), scoperte: $("#tabScoperte") };
-const views = { feed: $("#feedView"), studi: $("#studiView"), scoperte: $("#discView") };
+const grid = $("#grid"), more = $("#more"), status = $("#status");
+const q = $("#q"), cat = $("#cat"), cty = $("#cty"), src = $("#src"), std = $("#std");
+const relBtn = $("#relBtn"), favBtn = $("#favBtn");
+const eq = $("#eq"), ecat = $("#ecat"), ecty = $("#ecty"), ekind = $("#ekind");
+const ctlFeed = $("#ctlFeed"), ctlEnt = $("#ctlEnt");
+const tabs = { feed: $("#tabFeed"), studi: $("#tabStudi"), riviste: $("#tabRiviste"), scoperte: $("#tabScoperte") };
+const views = { feed: $("#feedView"), studi: $("#studiView"), riviste: $("#rivView"), scoperte: $("#discView") };
+const ORIGIN = { studi: "lista", riviste: "fonte", scoperte: "scoperta" };
 const MODES = { feed: "feed RSS", sitemap: "sitemap", pagina: "pagina del sito", nessuno: "non monitorabile" };
+const KINDS = { studio: "Studio", designer: "Designer", rivista: "Rivista" };
 const TOPICS = {
-  graphic: "Graphic design", branding: "Branding", editorial: "Editorial", print: "Print",
-  uxui: "UX/UI", exhibition: "Exhibition", comunicazione: "Comunicazione"
+  graphic: "Graphic design", type: "Type design", typography: "Typography", editorial: "Editorial design",
+  branding: "Branding", uxui: "UX/UI", exhibition: "Exhibition design", adv: "Adv & communication", motion: "Motion design"
 };
+const ent = new Map();
 
 function saveFavs() {
   try { localStorage.setItem("favs", JSON.stringify([...favs])); } catch (e) {}
@@ -28,8 +35,47 @@ function fmt(d) {
   return new Date(d).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" });
 }
 
+function fillSelect(sel, first, entries) {
+  sel.replaceChildren();
+  [["", first], ...entries].forEach(([v, l]) => {
+    const o = document.createElement("option");
+    o.value = v;
+    o.textContent = l;
+    sel.append(o);
+  });
+}
+
+function buildEntities() {
+  ent.clear();
+  srcMeta.forEach(s => {
+    let site = "";
+    try { site = new URL(s.feed).origin; } catch (e) {}
+    ent.set(s.name, { name: s.name, kind: "rivista", origin: "fonte", url: site, country: s.country || "", declared: s.topics || [], counts: {}, n: 0, latest: null });
+  });
+  studios.forEach(s => {
+    ent.set(s.name, { ...s, kind: s.kind || "studio", origin: s.origin || "lista", declared: s.topics || [], counts: {}, n: 0, latest: null });
+  });
+  items.forEach(i => {
+    const names = new Set(i.studios || []);
+    names.add(i.source);
+    names.forEach(n => {
+      const e = ent.get(n);
+      if (!e) return;
+      e.n++;
+      if (!e.latest) e.latest = i;
+      (i.topics || []).forEach(t => { e.counts[t] = (e.counts[t] || 0) + 1; });
+    });
+    i._c = [...names].map(n => (ent.get(n) || {}).country).filter(Boolean);
+  });
+  ent.forEach(e => {
+    const th = Math.max(2, Math.round(e.n * 0.1));
+    const derived = Object.entries(e.counts).filter(([, c]) => c >= th).map(([t]) => t);
+    e.topics = [...new Set([...e.declared, ...derived])];
+  });
+}
+
 function relevant(i) {
-  return (i.topics || []).length > 0 || i.source_type === "studio" || i.source_type === "graphic" || (i.studios || []).length > 0;
+  return (i.topics || []).length > 0 || ["studio", "graphic", "rivista"].includes(i.source_type) || (i.studios || []).length > 0;
 }
 
 function filtered() {
@@ -38,13 +84,13 @@ function filtered() {
     const st = i.studios || [];
     if (relOnly && !relevant(i)) return false;
     if (cat.value && !(i.topics || []).includes(cat.value)) return false;
+    if (cty.value && !(i._c || []).includes(cty.value)) return false;
     if (src.value && i.source !== src.value) return false;
     if (std.value === "__any" && !st.length) return false;
     if (std.value && std.value !== "__any" && !st.includes(std.value)) return false;
     if (onlyFavs && !favs.has(i.id)) return false;
     if (!t) return true;
-    const hay = (i.title + " " + i.summary + " " + i.source + " " + st.join(" ")).toLowerCase();
-    return hay.includes(t);
+    return (i.title + " " + i.summary + " " + i.source + " " + st.join(" ")).toLowerCase().includes(t);
   });
 }
 
@@ -53,6 +99,13 @@ function badge(text, extra) {
   b.className = "badge" + (extra ? " " + extra : "");
   b.textContent = text;
   return b;
+}
+
+function line(text, cls) {
+  const d = document.createElement("div");
+  d.className = cls;
+  d.textContent = text;
+  return d;
 }
 
 function card(i) {
@@ -85,7 +138,6 @@ function card(i) {
   a.textContent = i.title;
   if (safe) { a.href = i.link; a.target = "_blank"; a.rel = "noopener"; }
   h.append(a);
-
   body.append(meta, h);
 
   const tags = [...(i.studios || []).map(n => badge("★ " + n)), ...(i.topics || []).map(t => badge(TOPICS[t] || t, "cat"))];
@@ -111,7 +163,6 @@ function card(i) {
     onlyFavs ? render() : (b.textContent = favs.has(i.id) ? "♥ Salvato" : "♡ Salva");
   };
   body.append(b);
-
   el.append(body);
   return el;
 }
@@ -123,141 +174,136 @@ function render() {
   status.textContent = list.length ? list.length + " progetti" : "Nessun risultato";
 }
 
-function studioCard(s, disc) {
-  const mine = items.filter(i => (i.studios || []).includes(s.name));
+function entityCard(e) {
   const el = document.createElement("article");
   el.className = "card";
   const body = document.createElement("div");
   body.className = "body";
 
   const h = document.createElement("h2");
-  h.textContent = s.name;
+  h.textContent = e.name;
   body.append(h);
 
-  if (disc && s.city) {
-    const c = document.createElement("div");
-    c.className = "muted";
-    c.textContent = s.city;
-    body.append(c);
-  }
+  const place = [e.city, e.country].filter(Boolean).join(", ");
+  const sub = [KINDS[e.kind] || "", place].filter(Boolean).join(" · ");
+  if (sub) body.append(line(sub, "muted"));
 
   const meta = document.createElement("div");
   meta.className = "meta";
   const left = document.createElement("span");
-  left.textContent = mine.length + (mine.length === 1 ? " progetto" : " progetti");
+  left.textContent = e.n + (e.kind === "rivista" ? " articoli" : " progetti");
   const right = document.createElement("span");
-  right.textContent = s.url ? (MODES[s.mode] || "") : "sito da inserire";
+  right.textContent = e.origin === "fonte" ? "" : (e.url ? (MODES[e.mode] || "") : "sito da inserire");
   meta.append(left, right);
   body.append(meta);
 
-  if (disc && (s.focus || []).length) {
+  if ((e.topics || []).length) {
     const box = document.createElement("div");
     box.className = "studios";
-    box.append(...s.focus.map(t => badge(TOPICS[t] || t, "cat")));
+    box.append(...e.topics.map(t => badge(TOPICS[t] || t, "cat")));
     body.append(box);
   }
 
-  if (disc && s.note) {
+  if (e.note) {
     const p = document.createElement("p");
-    p.textContent = s.note;
+    p.textContent = e.note;
     body.append(p);
   }
 
-  if (s.url && s.status !== 200) {
+  if (e.origin !== "fonte" && e.url && e.status !== 200 && e.status !== undefined && e.status !== null) {
     const w = document.createElement("p");
     w.className = "warn";
-    w.textContent = "Sito non raggiungibile dal monitoraggio (" + (s.status || "errore") + ")";
+    w.textContent = "Sito non raggiungibile dal monitoraggio (" + e.status + ")";
     body.append(w);
   }
 
-  if (s.url && s.complete === false && s.pending > 0) {
-    const p = document.createElement("div");
-    p.className = "muted";
-    p.textContent = "Catalogazione in corso: restano " + s.pending + " pagine";
-    body.append(p);
+  if (e.url && e.complete === false && e.pending > 0) {
+    body.append(line("Catalogazione in corso: restano " + e.pending + " pagine", "muted"));
   }
 
-  if (mine.length) {
+  if (e.latest) {
     const p = document.createElement("p");
     const a = document.createElement("a");
-    a.textContent = "Ultimo: " + mine[0].title;
-    if (/^https?:\/\//.test(mine[0].link || "")) { a.href = mine[0].link; a.target = "_blank"; a.rel = "noopener"; }
+    a.textContent = "Ultimo: " + e.latest.title;
+    if (/^https?:\/\//.test(e.latest.link || "")) { a.href = e.latest.link; a.target = "_blank"; a.rel = "noopener"; }
     p.append(a);
     body.append(p);
   }
 
-  if (disc && s.found) {
-    const f = document.createElement("div");
-    f.className = "muted";
-    f.textContent = "Scoperto il " + new Date(s.found).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" });
-    body.append(f);
+  if (e.found) {
+    body.append(line("Scoperto il " + new Date(e.found).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" }), "muted"));
   }
 
   const row = document.createElement("div");
   row.className = "row";
-  if (/^https?:\/\//.test(s.url || "")) {
+  if (/^https?:\/\//.test(e.url || "")) {
     const a = document.createElement("a");
     a.textContent = "Apri sito ↗";
-    a.href = s.url;
+    a.href = e.url;
     a.target = "_blank";
     a.rel = "noopener";
     row.append(a);
   }
-  if (mine.length) {
+  if (e.n > 0) {
     const b = document.createElement("button");
     b.textContent = "Vedi progetti";
-    b.onclick = () => { std.value = s.name; showView("feed"); };
+    b.onclick = () => {
+      src.value = "";
+      std.value = "";
+      (e.origin === "fonte" ? src : std).value = e.name;
+      relOnly = false;
+      relBtn.classList.remove("on");
+      showView("feed");
+    };
     row.append(b);
   }
   body.append(row);
-
   el.append(body);
   return el;
 }
 
-function renderStudios() {
-  const count = s => items.filter(i => (i.studios || []).includes(s.name)).length;
-  const lista = studios.filter(s => s.origin !== "scoperta")
-    .sort((a, b) => (count(b) - count(a)) || a.name.localeCompare(b.name));
-  const scop = studios.filter(s => s.origin === "scoperta")
-    .sort((a, b) => (b.found || "").localeCompare(a.found || "") || a.name.localeCompare(b.name));
-  views.studi.replaceChildren(...lista.map(s => studioCard(s, false)));
-  if (scop.length) {
-    views.scoperte.replaceChildren(...scop.map(s => studioCard(s, true)));
+function renderEntities() {
+  const origin = ORIGIN[view];
+  const t = eq.value.trim().toLowerCase();
+  const list = [...ent.values()].filter(e => {
+    if (e.origin !== origin) return false;
+    if (ecat.value && !(e.topics || []).includes(ecat.value)) return false;
+    if (ecty.value && e.country !== ecty.value) return false;
+    if (view === "scoperte" && ekind.value && e.kind !== ekind.value) return false;
+    if (t && !((e.name + " " + (e.city || "") + " " + (e.note || "")).toLowerCase().includes(t))) return false;
+    return true;
+  });
+  list.sort(origin === "scoperta"
+    ? (a, b) => (b.found || "").localeCompare(a.found || "") || a.name.localeCompare(b.name)
+    : (a, b) => (b.n - a.n) || a.name.localeCompare(b.name));
+  if (!list.length) {
+    const d = line(view === "scoperte" ? "Nessuno studio scoperto con questi filtri. La ricerca parte ogni lunedì, oppure puoi lanciarla da Actions." : "Nessun risultato.", "empty");
+    views[view].replaceChildren(d);
   } else {
-    const e = document.createElement("div");
-    e.className = "empty";
-    e.textContent = "Nessuno studio scoperto ancora. La ricerca parte ogni lunedì, oppure puoi lanciarla da Actions.";
-    views.scoperte.replaceChildren(e);
+    views[view].replaceChildren(...list.map(entityCard));
   }
 }
 
 function showView(v) {
+  view = v;
   Object.keys(views).forEach(k => {
     views[k].hidden = k !== v;
     tabs[k].classList.toggle("on", k === v);
   });
-  controls.hidden = v !== "feed";
-  v === "feed" ? reset() : renderStudios();
+  ctlFeed.hidden = v !== "feed";
+  ctlEnt.hidden = v === "feed";
+  ekind.hidden = v !== "scoperte";
+  v === "feed" ? reset() : renderEntities();
   window.scrollTo(0, 0);
 }
 
 function reset() { shown = PAGE; render(); }
 
-function addOption(select, value, label) {
-  const o = document.createElement("option");
-  o.value = value;
-  o.textContent = label;
-  select.append(o);
-}
-
 q.addEventListener("input", reset);
-cat.addEventListener("change", reset);
-src.addEventListener("change", reset);
-std.addEventListener("change", reset);
-tabs.feed.addEventListener("click", () => showView("feed"));
-tabs.studi.addEventListener("click", () => showView("studi"));
-tabs.scoperte.addEventListener("click", () => showView("scoperte"));
+[cat, cty, src, std].forEach(s => s.addEventListener("change", reset));
+[eq].forEach(s => s.addEventListener("input", renderEntities));
+[ecat, ecty, ekind].forEach(s => s.addEventListener("change", renderEntities));
+Object.keys(tabs).forEach(k => tabs[k].addEventListener("click", () => showView(k)));
 relBtn.addEventListener("click", () => {
   relOnly = !relOnly;
   relBtn.classList.toggle("on", relOnly);
@@ -272,15 +318,27 @@ more.addEventListener("click", () => { shown += PAGE; render(); });
 
 const getJson = u => fetch(u, { cache: "no-cache" }).then(r => r.json());
 
-Promise.all([getJson("data/items.json"), getJson("data/studios.json").catch(() => [])])
-  .then(([data, st]) => {
-    items = data;
-    studios = st;
-    [...new Set(items.map(i => i.source))].sort().forEach(n => addOption(src, n, n));
-    addOption(std, "__any", "★ Solo studi seguiti");
-    [...new Set(items.flatMap(i => i.studios || []))].sort().forEach(n => addOption(std, n, n));
-    render();
-  })
-  .catch(() => { status.textContent = "Impossibile caricare i dati."; });
+Promise.all([
+  getJson("data/items.json"),
+  getJson("data/studios.json").catch(() => []),
+  getJson("data/sources.json").catch(() => [])
+]).then(([data, st, sm]) => {
+  items = data;
+  studios = st;
+  srcMeta = sm;
+  buildEntities();
+
+  const topicOpts = Object.entries(TOPICS);
+  const countries = [...new Set([...ent.values()].map(e => e.country).filter(Boolean))].sort((a, b) => a.localeCompare(b)).map(c => [c, c]);
+  fillSelect(cat, "Tutte le categorie", topicOpts);
+  fillSelect(ecat, "Tutte le categorie", topicOpts);
+  fillSelect(cty, "Tutti i paesi", countries);
+  fillSelect(ecty, "Tutti i paesi", countries);
+  const sources = [...new Set(items.map(i => i.source))].sort().map(n => [n, n]);
+  fillSelect(src, "Tutte le fonti", sources);
+  const stud = [...new Set(items.flatMap(i => i.studios || []))].sort().map(n => [n, n]);
+  fillSelect(std, "Tutti gli studi", [["__any", "★ Solo studi seguiti"], ...stud]);
+  render();
+}).catch(() => { status.textContent = "Impossibile caricare i dati."; });
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
