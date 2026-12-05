@@ -5,19 +5,21 @@ from urllib.parse import urlparse, urljoin, urldefrag
 import xml.etree.ElementTree as ET
 import feedparser
 import requests
+from topics import classify
 
 ROOT = Path(__file__).resolve().parent.parent
 WATCH = ROOT / "watchlist.json"
+DISC = ROOT / "data" / "discovered.json"
 ITEMS = ROOT / "data" / "items.json"
 NEW = ROOT / "data" / "new_items.json"
 STATE = ROOT / "data" / "site_state.json"
 STUDIOS = ROOT / "data" / "studios.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DesignRadar/1.0; personal use)"}
-BASELINE = 5
-MAX_PER_STUDIO = 8
-MAX_TOTAL = 60
-MAX_KNOWN = 6000
-MAX_ITEMS = 3000
+MAX_PER_STUDIO = 60
+MAX_TOTAL = 400
+MAX_KNOWN = 8000
+MAX_OTHER = 3000
+UNDATED = "2000-01-01T00:00:00+00:00"
 
 INCLUDE = re.compile(
     r"/(work|works|projects?|cases?|case-stud(?:y|ies)|portfolio|progett[io]|lavor[io]|stories|story|selected-work)/[^/]+",
@@ -200,22 +202,52 @@ def page_info(url):
     img = meta(text, "og:image") or meta(text, "twitter:image")
     if img:
         img = urljoin(url, img)
-    return {"title": title[:200], "summary": desc[:400], "image": img or None}
+    pub = meta(text, "article:published_time") or meta(text, "og:updated_time")
+    if not pub:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', text)
+        pub = m.group(1) if m else ""
+    return {"title": title[:200], "summary": desc[:400], "image": img or None, "date": parse_date(pub)}
+
+
+def studio_list():
+    out = []
+    for w in load(WATCH, []):
+        out.append({"name": w["name"], "url": (w.get("url") or "").strip(), "origin": "lista"})
+    names = {o["name"] for o in out}
+    for d in load(DISC, []):
+        if d.get("name") and d["name"] not in names:
+            names.add(d["name"])
+            out.append({
+                "name": d["name"], "url": (d.get("url") or "").strip(), "origin": "scoperta",
+                "city": d.get("city", ""), "focus": d.get("focus", []),
+                "note": d.get("note", ""), "found": d.get("found", ""),
+            })
+    return out
+
+
+def trim(items):
+    items = sorted(items, key=lambda i: i["date"], reverse=True)
+    out, others = [], 0
+    for i in items:
+        if i.get("source_type") == "studio":
+            out.append(i)
+        elif others < MAX_OTHER:
+            out.append(i)
+            others += 1
+    return out
 
 
 def main():
-    watch = load(WATCH, [])
     state = load(STATE, {})
     items = load(ITEMS, [])
     known_ids = {i["id"] for i in items}
-    created = []
-    studios = []
+    created, studios = [], []
     now = datetime.now(timezone.utc).isoformat()
 
-    for w in watch:
-        name = w["name"]
-        url = (w.get("url") or "").strip()
-        info = {"name": name, "url": url, "status": None, "mode": "nessuno", "pages": 0, "checked": now}
+    for w in studio_list():
+        name, url = w["name"], w["url"]
+        info = dict(w)
+        info.update({"status": None, "mode": "nessuno", "pages": 0, "checked": now, "complete": False, "pending": 0})
         studios.append(info)
         if not url:
             print(name + ": sito non indicato")
@@ -253,51 +285,63 @@ def main():
                 print(name + ": nessuna pagina trovata (sito probabilmente in JavaScript)")
                 continue
 
-            st = state.get(name)
-            first = st is None
-            old = list(st["known"]) if st else []
+            st = state.get(name, {})
+            old = list(st.get("known", []))
             old_set = set(old)
-            if first:
-                pool = sorted(selected, key=lambda c: c[1] or "", reverse=True)[:BASELINE]
-            else:
-                pool = [c for c in selected if h10(c[0]) not in old_set][:MAX_PER_STUDIO]
+            fails = dict(st.get("fails", {}))
+            catalog_mode = not st.get("complete", False)
 
-            failed, count = set(), 0
+            remaining = [c for c in selected if h10(c[0]) not in old_set]
+            remaining.sort(key=lambda c: c[1] or "", reverse=True)
+            pool = remaining[:MAX_PER_STUDIO]
+
+            processed, count = set(), 0
             for link, lm in pool:
                 if len(created) >= MAX_TOTAL:
                     break
+                hh = h10(link)
                 if item_id(link) in known_ids:
+                    processed.add(hh)
                     continue
                 pi = page_info(link)
                 if not pi or not pi["title"]:
-                    failed.add(h10(link))
+                    fails[hh] = fails.get(hh, 0) + 1
+                    if fails[hh] >= 3:
+                        processed.add(hh)
                     continue
+                date = pi["date"] or parse_date(lm) or (UNDATED if catalog_mode else now)
+                text = pi["title"] + " " + pi["summary"] + " " + urlparse(link).path.replace("-", " ").replace("/", " ")
                 item = {
                     "id": item_id(link),
                     "source": name,
                     "source_type": "studio",
                     "title": pi["title"],
                     "link": link,
-                    "date": parse_date(lm) or now,
+                    "date": date,
                     "summary": pi["summary"],
                     "image": pi["image"],
                     "tags": [],
                     "studios": [name],
+                    "topics": classify(text),
                 }
                 created.append(item)
                 known_ids.add(item["id"])
+                processed.add(hh)
                 count += 1
                 time.sleep(0.3)
 
-            marked = selected if first else pool
-            fresh = [h10(l) for l, _ in marked if h10(l) not in failed and h10(l) not in old_set]
-            state[name] = {"known": (old + fresh)[-MAX_KNOWN:], "mode": mode}
+            left = [c for c in remaining if h10(c[0]) not in processed]
+            complete = len(left) == 0
+            fresh = [x for x in processed if x not in old_set]
+            state[name] = {"known": (old + fresh)[-MAX_KNOWN:], "fails": fails, "complete": complete, "mode": mode}
+            info["complete"] = complete
+            info["pending"] = len(left)
             print(name + ": " + mode + " | " + str(len(selected)) + " pagine | nuovi: " + str(count)
-                  + (" (prima esecuzione)" if first else ""))
+                  + (" | restano " + str(len(left)) if left else " | catalogo completo"))
         except Exception as ex:
             print("ERRORE su " + name + ": " + str(ex)[:100])
 
-    items = sorted(created + items, key=lambda i: i["date"], reverse=True)[:MAX_ITEMS]
+    items = trim(created + items)
     save(ITEMS, items)
     save(NEW, load(NEW, []) + created)
     save(STATE, state)
