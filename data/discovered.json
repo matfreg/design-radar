@@ -1,0 +1,20 @@
+[
+  {"name": "KINN Studio", "kind": "studio", "url": "https://kinnstudio.dk/", "city": "", "country": "Danimarca", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Laura Bello Studio", "kind": "studio", "url": "https://www.laurabellostudio.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Atelier DE_VISION", "kind": "studio", "url": "https://de-vision.hu/", "city": "", "country": "Ungheria", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Visch Scenography Design", "kind": "studio", "url": "https://visch.space/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "studio neospektiv", "kind": "studio", "url": "https://neospektiv.de/", "city": "", "country": "Germania", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Hiruki Studio", "kind": "studio", "url": "https://hirukistudio.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Studio ITS", "kind": "studio", "url": "https://studioits.ch/", "city": "", "country": "Svizzera", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Museographia", "kind": "studio", "url": "https://www.museographia.com/", "city": "", "country": "", "topics": ["exhibition"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "UXUI", "kind": "studio", "url": "https://uxui.ee/", "city": "", "country": "Estonia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "PUOI Studio", "kind": "studio", "url": "https://puoistudio.nl/", "city": "", "country": "Paesi Bassi", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Little Studio", "kind": "studio", "url": "https://little.studio/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "MOST", "kind": "studio", "url": "https://www.themost.it/", "city": "", "country": "Italia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Emmaboshi studio", "kind": "studio", "url": "https://emmaboshi.net/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Design Studio Milano", "kind": "studio", "url": "https://designstudiomilano.com/", "city": "Milano", "country": "Italia", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "VANTA", "kind": "studio", "url": "https://digitalvanta.com/", "city": "", "country": "", "topics": ["uxui"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Tüpokompanii", "kind": "studio", "url": "https://www.typokompanii.com/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Overtype Foundry", "kind": "studio", "url": "https://www.overtypefoundry.com/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"},
+  {"name": "Obrysy Type Studio", "kind": "studio", "url": "https://obrysy.xyz/", "city": "", "country": "", "topics": ["type", "typography"], "note": "", "found": "2026-12-05", "query": "ricostruito dal log"}
+]
