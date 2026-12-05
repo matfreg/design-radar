@@ -16,8 +16,8 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 12px 10px}
 h1{margin:0 0 8px;font-size:18px;letter-spacing:.03em}
-.tabs{display:flex;gap:8px;margin-bottom:8px}
-.tabs button{flex:1}
+.tabs{display:flex;gap:6px;margin-bottom:8px}
+.tabs button{flex:1;padding:8px 4px;font-size:14px}
 .controls{display:flex;gap:8px;flex-wrap:wrap}
 input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
 input{flex:1 1 160px;min-width:0}
@@ -51,24 +51,28 @@ button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   <div class="tabs">
     <button id="tabFeed" class="on">Feed</button>
     <button id="tabStudi">Studi</button>
+    <button id="tabRiviste">Riviste</button>
     <button id="tabScoperte">Scoperte</button>
   </div>
-  <div class="controls">
+  <div id="ctlFeed" class="controls">
     <input id="q" type="search" placeholder="Cerca…">
-    <select id="cat">
-      <option value="">Tutte le categorie</option>
-      <option value="graphic">Graphic design</option>
-      <option value="branding">Branding</option>
-      <option value="editorial">Editorial</option>
-      <option value="print">Print</option>
-      <option value="uxui">UX/UI</option>
-      <option value="exhibition">Exhibition design</option>
-      <option value="comunicazione">Comunicazione</option>
-    </select>
-    <select id="src"><option value="">Tutte le fonti</option></select>
-    <select id="std"><option value="">Tutti gli studi</option></select>
+    <select id="cat"></select>
+    <select id="cty"></select>
+    <select id="src"></select>
+    <select id="std"></select>
     <button id="relBtn" class="on">Solo pertinenti</button>
     <button id="favBtn">♥ Preferiti</button>
+  </div>
+  <div id="ctlEnt" class="controls" hidden>
+    <input id="eq" type="search" placeholder="Cerca per nome o città…">
+    <select id="ecat"></select>
+    <select id="ecty"></select>
+    <select id="ekind">
+      <option value="">Tutti i tipi</option>
+      <option value="studio">Studi</option>
+      <option value="designer">Designer</option>
+      <option value="rivista">Riviste</option>
+    </select>
   </div>
 </header>
 <div id="feedView">
@@ -77,6 +81,7 @@ button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   <button id="more" hidden>Carica altri</button>
 </div>
 <section id="studiView" class="grid" hidden></section>
+<section id="rivView" class="grid" hidden></section>
 <section id="discView" class="grid" hidden></section>
 <script src="app.js"></script>
 </body>
