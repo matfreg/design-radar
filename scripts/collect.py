@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urljoin
 import feedparser
 import requests
-from topics import classify
+from topics import classify, TOPICS_VERSION
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
@@ -61,7 +61,7 @@ def save(path, data):
 
 def get_feed(url):
     try:
-        r = requests.get(url, headers=HEADERS, timeout=30)
+        r = requests.get(url, headers=HEADERS, timeout=(8, 25))
     except Exception as ex:
         return None, "errore di rete: " + str(ex)[:80]
     if r.status_code != 200:
@@ -73,7 +73,7 @@ def discover(url):
     p = urlparse(url)
     root = p.scheme + "://" + p.netloc + "/"
     try:
-        r = requests.get(root, headers=HEADERS, timeout=30)
+        r = requests.get(root, headers=HEADERS, timeout=(8, 25))
     except Exception:
         return []
     urls = []
@@ -176,17 +176,19 @@ def main():
                 "tags": [],
                 "studios": match_studios(text, watch),
                 "topics": classify(text),
+                "tv": TOPICS_VERSION,
             })
             count += 1
         print(src["name"] + ": " + str(count) + " nuovi")
 
     for i in items:
-        if i.get("source") in types and i.get("source_type") != "studio":
+        if i.get("source") in types and i.get("source_type") not in ("studio", "rivista"):
             i["source_type"] = types[i["source"]]
-        if "studios" not in i:
+        if not i.get("studios"):
             i["studios"] = match_studios(i["title"] + " " + i.get("summary", ""), watch)
-        if "topics" not in i:
+        if i.get("tv") != TOPICS_VERSION:
             i["topics"] = classify(i["title"] + " " + i.get("summary", ""))
+            i["tv"] = TOPICS_VERSION
 
     items = trim(new + items)
     save(ITEMS, items)
