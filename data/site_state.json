@@ -860,5 +860,14 @@
   "complete": false,
   "mode": "sitemap",
   "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Studio Polpo": {
+  "known": [],
+  "fails": {
+   "8f434e2d65": 1
+  },
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T18:34:06.686836+00:00"
  }
 }
