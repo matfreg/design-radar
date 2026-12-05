@@ -1,0 +1,454 @@
+{
+ "Pentagram": {
+  "known": [
+   "81ae4b5eff",
+   "80da4ff5ec",
+   "dc3e38e823",
+   "ca4dbd4e5e",
+   "2845a6e337",
+   "2199d0765e",
+   "62f5616b68",
+   "58372b44c7",
+   "a932b388b5",
+   "2ce908055a",
+   "ead3b9b9db",
+   "da5594e08d",
+   "d14498e148",
+   "d7914ab815",
+   "3b128ab41d",
+   "d1d48c2e32",
+   "67a54f8643",
+   "b6888923c4",
+   "c920e0f006",
+   "30d8f535fd",
+   "a7a598e11a",
+   "a0f2cc40a9",
+   "2fbdf7d7cb",
+   "9273ec2976",
+   "6ccc9933f8",
+   "507c89137e",
+   "74a4dbfc0d",
+   "d5620a71f9",
+   "aa9d9cd411",
+   "5db9556062",
+   "7136f2a304",
+   "472798b371",
+   "dce8264fd6",
+   "83a65ec113",
+   "4e54bc7f3e",
+   "9618f145e9",
+   "2ab369d3ee",
+   "e3804ee3f4",
+   "a7a8b5d844"
+  ],
+  "fails": {
+   "17e5c0410d": 1
+  },
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Landor": {
+  "known": [
+   "83e71e1051",
+   "19049a470b",
+   "b4dc20dce8",
+   "f0a9a2c9ea",
+   "9f46d91390",
+   "b19e97c765",
+   "b366ebde92"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Bureau Borsche": {
+  "known": [
+   "3671ea6f91",
+   "c6dc585463",
+   "1103aac4ff",
+   "271e17e8d8",
+   "c86dbee1ec",
+   "8c16a82da7",
+   "d41b38b741",
+   "ec8e8952ce",
+   "27d8a6585c",
+   "6fb5277ff0",
+   "b47cb17c0e",
+   "00ffb31cfd",
+   "8c2a8554ce",
+   "17ddb2eb03",
+   "d72beacfd6",
+   "632137150e",
+   "7b27449b99",
+   "5f1ab947f0",
+   "79c7a69024",
+   "a80360dad3",
+   "1bfc551ddb",
+   "4ceac48238",
+   "986b72c94a",
+   "49a9c937f8",
+   "6a30123a4c",
+   "972c6de2c6",
+   "59a8981ec2",
+   "e6aa4823ea",
+   "550a79d6ab",
+   "641ee7320b",
+   "08680e4829",
+   "82178341b2",
+   "84b8cb2ccd",
+   "9ba1117b32",
+   "8cc96784e4",
+   "bc3cff7c80",
+   "df986329da",
+   "4eac27d78a",
+   "43fd3b7d24",
+   "fb3b0a3444"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "KesselsKramer": {
+  "known": [
+   "cda1b069f5",
+   "f06ec72e9d",
+   "56195fa70c",
+   "28dc4455c1",
+   "daa37b6acf",
+   "142941861b",
+   "b109850916",
+   "bd10181337"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Studio Dia": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Patryk Hardziej": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Neville Brody": {
+  "known": [
+   "b9aa15c9a0",
+   "28ddf86274",
+   "fa17474fae",
+   "4860cef033",
+   "9c70d95b5e",
+   "ef9d27ed91",
+   "338ba0827d",
+   "38be21e1c6",
+   "9c974fbf64",
+   "20e5ff54df",
+   "e2e4503df4",
+   "595bd1a931",
+   "ec11329904",
+   "d259d95657",
+   "c807d5cb2c"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Studio FM Milano": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Interbrand": {
+  "known": [
+   "bd22c5acbf",
+   "6147e6cce6",
+   "95a50dfb56",
+   "910e539248",
+   "d3946cb715",
+   "21439fecb7",
+   "efdab476c4"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Studio Dumbar": {
+  "known": [
+   "3a083f3ced",
+   "0fe7325ccc",
+   "1eded0bdc2",
+   "b873e860d1",
+   "d3b83a33e6",
+   "c32db6785c",
+   "5a99e9b511",
+   "00ae946b74",
+   "9172a6c49d",
+   "a110964162",
+   "07864c55da",
+   "753b7bd84f",
+   "6054ba38d3",
+   "10a50f8142",
+   "69e738e4f4",
+   "ecba5cf775",
+   "a69ce2a213",
+   "84d9bd05b6",
+   "e9e56c84b0",
+   "aa4a79065a",
+   "106449233a",
+   "1dde2c9c4f",
+   "7a6e1b39a0",
+   "f0060226ba",
+   "f020582da0",
+   "0cbe2db227",
+   "35bea80996",
+   "620a717d41",
+   "7307fd1e85",
+   "09df23b5fb",
+   "362fedebf1",
+   "7931f8bb64",
+   "3c6cb350b2",
+   "db6acceb68",
+   "7386e688e8",
+   "dc75bd9338",
+   "6ad3c170ce",
+   "50a52dde97",
+   "0f0d5bca51",
+   "63244a4a37"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "FIONDA": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Mstudio": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Metodo": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Holbein and Partners": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Wolff Olins": {
+  "known": [
+   "676e92189f",
+   "3d61b5604c",
+   "da93c412d4",
+   "fc991cee60",
+   "c389df8fbb",
+   "17e8fcd409",
+   "4a65d1be98",
+   "aea7ae5586",
+   "43cc9ef60d",
+   "5dde2d02fb",
+   "efdc96a449"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Superunion": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Base Design": {
+  "known": [
+   "4a150f44cb",
+   "31f0f3c105",
+   "1795ade035",
+   "762039d5d6",
+   "cc9bcfa9ea",
+   "1e97a3e0a3",
+   "37722ecc2b",
+   "205aa60955",
+   "96380da854",
+   "d15b1ac984"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Johnson Banks": {
+  "known": [],
+  "fails": {
+   "09ab68138a": 1,
+   "b3b3ff50cd": 1,
+   "c51d2137e7": 1,
+   "f32fa923ab": 1,
+   "d7609c931b": 1,
+   "4895db8782": 1,
+   "18d7737c76": 1,
+   "f0b6a1e06d": 1,
+   "ed585291d9": 1,
+   "6ae7a44330": 1,
+   "a726e60736": 1,
+   "20ee0cb783": 1,
+   "ef9fc99831": 1,
+   "0916310d29": 1,
+   "82306926af": 1,
+   "f7a557f2e8": 1,
+   "8ff8c5b776": 1,
+   "7b04de2a76": 1,
+   "68517bb335": 1,
+   "fc4c0480d3": 1,
+   "03929fd835": 1,
+   "4453c5fd2a": 1,
+   "ed3864e6be": 1,
+   "b6c788b82d": 1,
+   "badf22f825": 1,
+   "826ceb9f64": 1,
+   "50f1055f32": 1,
+   "9f69302949": 1,
+   "2d1ccbcd21": 1,
+   "4b8eb21320": 1,
+   "d52c6dfaed": 1,
+   "0b508d5d91": 1,
+   "7249912917": 1,
+   "a50efe9806": 1,
+   "6dd1b503a9": 1,
+   "1cc75604d2": 1,
+   "6f7f4ada3e": 1,
+   "da47858315": 1,
+   "39b44135c8": 1,
+   "f5562f0648": 1
+  },
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Experimental Jetset": {
+  "known": [],
+  "fails": {
+   "2448711e23": 1
+  },
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Sagmeister & Walsh": {
+  "known": [
+   "834457c73b",
+   "f8269dec51",
+   "ff89adfeba"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Why Not Associates": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Irma Boom": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Koto": {
+  "known": [
+   "5da3f80e89",
+   "fdca1ce29e",
+   "ebb05e2bb9",
+   "147aae7305",
+   "7352a4642e",
+   "355b95266e"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Mucho": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Leftloft": {
+  "known": [
+   "10d273a66a",
+   "0b37880520",
+   "c785bcf231",
+   "92b1d2611c",
+   "7961644e4a",
+   "99b09d4a4d",
+   "62de09d9cf",
+   "b096c88324",
+   "910b3d768f",
+   "90140c7fd0",
+   "588485d2cd",
+   "e3e599e7f8",
+   "f4fc9822aa",
+   "1a65c43322",
+   "3651496931",
+   "f836023a92",
+   "505eb62a5a",
+   "e9944df44b",
+   "63735525ff",
+   "c323e3b7c2",
+   "72a49e8fce",
+   "268a39d9a8",
+   "35cda4e2a4",
+   "5f7a17bfe4",
+   "17c2ea14fe",
+   "12f71259ac",
+   "c43cca449c",
+   "9c50dd2fdf",
+   "6b857e9750",
+   "04cdf75ec1",
+   "f767f75a55",
+   "725ea13873",
+   "88c5d84eee",
+   "3cb77e5569",
+   "55ef53d570",
+   "92556b9503",
+   "dc299647c9",
+   "34bead289d",
+   "7d574ac65d",
+   "f55f5f4b4d"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Studio Temp": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Tassinari/Vetta": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Migliore+Servetto": {
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Studio Azzurro": {
+  "known": [
+   "a8dcced167",
+   "b1b2f33345",
+   "99791d8b78",
+   "6dd86ce5fa",
+   "ef32d783e4",
+   "306611fb26",
+   "e796646628",
+   "ba5cbfedc8",
+   "79588018df",
+   "7c7f780c7f"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Atelier Brückner": {
+  "known": [
+   "c2ea9f82da"
+  ],
+  "fails": {
+   "faf6661cc7": 1
+  },
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T15:39:51.983395+00:00"
+ }
+}
