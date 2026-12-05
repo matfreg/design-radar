@@ -450,5 +450,415 @@
   "complete": false,
   "mode": "pagina",
   "last": "2026-12-05T15:39:51.983395+00:00"
+ },
+ "Ralph Appelbaum Associates": {
+  "known": [
+   "18e69bc279",
+   "253b1e2dac",
+   "e91c94f1cb",
+   "c276b442db",
+   "f3484973e0",
+   "d87c5c1ea0",
+   "9b4c8479a5",
+   "329c39fc6a",
+   "732ce06874",
+   "4170403c5b",
+   "7d18210388",
+   "f20103e24e"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "pagina",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Gallagher & Associates": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Space & Interaction": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "KINN Studio": {
+  "known": [
+   "5d92d3b32f",
+   "41a7b7dfb3",
+   "30d26f7258",
+   "1cfaf21313",
+   "0a9d4821b4",
+   "62ed362ac5",
+   "88ff75377c",
+   "da69da7ab6",
+   "48ff52bb56",
+   "2e6b401bc2",
+   "1604e1bc40",
+   "7bd7d714ee",
+   "796cacb828",
+   "d59c6361ed",
+   "c324b8331c",
+   "62f19dcf43"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Laura Bello Studio": {
+  "known": [
+   "41cf99adc8",
+   "d629852bad",
+   "20f9e38b45",
+   "2d6baab49a",
+   "6a92c4a936",
+   "d81c50c35a",
+   "95feb47eac",
+   "481e6a17cf",
+   "86ef7ab335",
+   "36ef6a38ba"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Atelier DE_VISION": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Visch Scenography Design": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "studio neospektiv": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Hiruki Studio": {
+  "known": [
+   "dcf84edd0e",
+   "aa73a21391",
+   "2fa513541b",
+   "7e29bcf835",
+   "4a1a6b5251",
+   "400e49b7aa",
+   "5235339570",
+   "c01cc52a8e",
+   "ac28162b3e",
+   "4f801658b0",
+   "9942254210",
+   "585c361d04",
+   "3f222626bd",
+   "b8d8cd9b05",
+   "fe84948bed",
+   "c762120ee4",
+   "fe7f0df46f",
+   "e6aae72170",
+   "58710667e0",
+   "0bb6d0929f",
+   "6c9234dcce",
+   "fe5f52eb15",
+   "59c863e96b",
+   "5bee7f23a0",
+   "e5348a193c",
+   "b9540fbc5f",
+   "c0b0899287",
+   "0373594ce1",
+   "08b8e0d641",
+   "0f6b4a1446",
+   "d1eee3b104",
+   "4efde81c43",
+   "77a46029e0",
+   "9e7549dbc5",
+   "7d937439a0",
+   "8d1683f7c3",
+   "197415fec1",
+   "7f14582f40",
+   "bd3ac8482f",
+   "8f9430f480"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Studio ITS": {
+  "known": [
+   "43cd00ab3e",
+   "7ada3cfb3f"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Museographia": {
+  "known": [
+   "4113e89b03",
+   "83c5e79f0d",
+   "d419a2857b",
+   "9c7f6f7375",
+   "f124f3b649",
+   "6bdddfd8d0",
+   "ea6c72055f",
+   "d78f20edfe",
+   "368455f87c",
+   "10ca6230ed",
+   "fda7cc485e",
+   "6e4b719267",
+   "afd81734e3",
+   "8ed9fdfda7",
+   "791454d4ba",
+   "175d96ec23",
+   "67edffba0f",
+   "e30ecc6b9f",
+   "7c2725c682",
+   "572057b141",
+   "ba263090f7",
+   "b7a06fcf9f",
+   "e97c148eb4",
+   "8f613f6adf",
+   "52b49ef6bb",
+   "72d11bdf39",
+   "6014a72acd",
+   "c256bd2d39",
+   "cf70a98513",
+   "0d7006835a",
+   "d1c70c9875",
+   "1594252b6a",
+   "e036956ff4",
+   "2c3e9bf5f1",
+   "4d26b61bd8",
+   "0947caec77",
+   "881f7189ca",
+   "8a8acb3ff8",
+   "e547604ede",
+   "092355af3b"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "UXUI": {
+  "known": [
+   "4731c96d61",
+   "82cd77207e",
+   "3316aa6045"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "PUOI Studio": {
+  "known": [
+   "f71b61dea5",
+   "9424281b5d",
+   "2fdb1fc00f",
+   "dd1a0ce0c5",
+   "20537e9e51",
+   "b56078a166",
+   "d994d62032",
+   "2b6e970cbe",
+   "98eb22993b",
+   "c9da419e04",
+   "5ee42ae0fb",
+   "c5ef599331",
+   "adaa260ae1",
+   "2f7993dc07",
+   "b4ceb766f9",
+   "82488ac9c7",
+   "f466720132",
+   "290886be8f",
+   "c3a689d733",
+   "8991edd8ec"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Little Studio": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "MOST": {
+  "known": [
+   "05d9ea99a4",
+   "96cec3f05f",
+   "b7e45f89a0",
+   "e9c1c9b9fa",
+   "3b8ad18250",
+   "333894b8f8",
+   "1d21bdfc3a",
+   "e40d54acb4",
+   "0764536402",
+   "aef1721253",
+   "2aece4f38d",
+   "ba3a7acc16",
+   "5632122526",
+   "fd65d48ed9",
+   "4540a11d9b",
+   "ca6b5cebdf",
+   "9fe461ad36",
+   "35adb42d17",
+   "10a1443ec7",
+   "d776716f86",
+   "64f7a639c9",
+   "989c9e1aff",
+   "30ac399a1d",
+   "058457e6b3",
+   "6196d98f3b",
+   "4906706b1c",
+   "e0fc121c94",
+   "fdbd0ecc09",
+   "6eaaf82b05",
+   "502312300c",
+   "05137d2b36",
+   "e009dbe174",
+   "beb482b5f5",
+   "f1cabe0117",
+   "8859ddc854",
+   "961501a5b5",
+   "d2b05d6167",
+   "28d8a07d02",
+   "93416b2664",
+   "26a1f20ecb"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Emmaboshi studio": {
+  "known": [
+   "83097e5fd7",
+   "58edbbfd49"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "pagina",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Design Studio Milano": {
+  "known": [
+   "3834c16a1f",
+   "5c54b70dad",
+   "ff3f633f30",
+   "663e47eabf",
+   "6865b44e9c",
+   "757ae8b536",
+   "15f7cdb947",
+   "04f731afd1",
+   "d06cd0b52a",
+   "262f62d5cb"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "VANTA": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Tüpokompanii": {
+  "known": [
+   "63362d58b4",
+   "2ff2b62e45",
+   "a44e83e7b9",
+   "1f79263c2e",
+   "bc430820c2",
+   "30fc007391",
+   "bdab70b59a",
+   "0e4ed6b314",
+   "45f5d82260",
+   "21e961633d",
+   "58e10f601b",
+   "4c1100482a",
+   "b831363d4b"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Overtype Foundry": {
+  "known": [
+   "2534109877",
+   "4f873a8710"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "pagina",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Obrysy Type Studio": {
+  "known": [
+   "8499524225",
+   "b5364f98e4",
+   "b25d1cd9cf",
+   "f19885470a",
+   "5873bd19a3",
+   "74d53e7443"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "MULU OFFICE": {
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Sparks Edition": {
+  "known": [
+   "e914f8c110",
+   "5129554d56",
+   "5a7a0a4cf3",
+   "2165d4c222",
+   "4f30e355ca",
+   "a2a44da845",
+   "1c43cf2ae0",
+   "84cb1fd5d2",
+   "66662d064b",
+   "976b4564aa"
+  ],
+  "fails": {},
+  "complete": true,
+  "mode": "feed",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Soi Books Studio": {
+  "known": [
+   "75546e1b86",
+   "60b60ccdf2"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
+ },
+ "Gráfion Estúdio Editorial": {
+  "known": [
+   "0caffb1c3c",
+   "f11857ccca",
+   "7aff2690af",
+   "57d19c50f3",
+   "854a4fea6c",
+   "b4ef4e8e40",
+   "24005efb85",
+   "01a4c270f8",
+   "bba99e3e0f",
+   "18bb444bb1",
+   "97d7f015b0",
+   "a7b369423e",
+   "f5e6695a76",
+   "b750b0fe29",
+   "064f821c95",
+   "fd281b4a38",
+   "32c5c9efd0",
+   "6ac7a99e93",
+   "cd32a86f55",
+   "e1526616aa",
+   "ee333fdfcb",
+   "724b80cca2"
+  ],
+  "fails": {},
+  "complete": false,
+  "mode": "sitemap",
+  "last": "2026-12-05T16:24:01.220185+00:00"
  }
 }
