@@ -5,20 +5,24 @@ from urllib.parse import urlparse, urljoin, urldefrag
 import xml.etree.ElementTree as ET
 import feedparser
 import requests
-from topics import classify
+from topics import classify, TOPICS_VERSION
 
 ROOT = Path(__file__).resolve().parent.parent
 WATCH = ROOT / "watchlist.json"
+META = ROOT / "watchlist_meta.json"
 DISC = ROOT / "data" / "discovered.json"
 ITEMS = ROOT / "data" / "items.json"
 NEW = ROOT / "data" / "new_items.json"
 STATE = ROOT / "data" / "site_state.json"
 STUDIOS = ROOT / "data" / "studios.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; DesignRadar/1.0; personal use)"}
-MAX_PER_STUDIO = 60
-MAX_TOTAL = 400
+MAX_PER_STUDIO = 40
+MAX_TOTAL = 250
 MAX_KNOWN = 8000
 MAX_OTHER = 3000
+MAG_FIRST = 20
+MAX_RUN_SECONDS = 40 * 60
+MAX_STUDIO_SECONDS = 150
 UNDATED = "2000-01-01T00:00:00+00:00"
 
 INCLUDE = re.compile(
@@ -43,7 +47,7 @@ def save(path, data):
 
 def get(url):
     try:
-        return requests.get(url, headers=HEADERS, timeout=20)
+        return requests.get(url, headers=HEADERS, timeout=(8, 15))
     except Exception:
         return None
 
@@ -107,7 +111,7 @@ def sitemap_urls(origin):
     out = []
 
     def parse(u, depth):
-        if u in seen or len(seen) > 25 or len(out) > 5000:
+        if u in seen or len(seen) > 15 or len(out) > 5000:
             return
         seen.add(u)
         r = get(u)
@@ -210,16 +214,24 @@ def page_info(url):
 
 
 def studio_list():
-    out = []
+    meta_all = load(META, {})
+    out, names = [], set()
     for w in load(WATCH, []):
-        out.append({"name": w["name"], "url": (w.get("url") or "").strip(), "origin": "lista"})
-    names = {o["name"] for o in out}
+        m = meta_all.get(w["name"], {})
+        names.add(w["name"])
+        out.append({
+            "name": w["name"], "url": (w.get("url") or "").strip(), "origin": "lista",
+            "kind": m.get("kind", "studio"), "country": m.get("country", ""),
+            "topics": m.get("topics", []),
+        })
     for d in load(DISC, []):
-        if d.get("name") and d["name"] not in names:
-            names.add(d["name"])
+        n = d.get("name")
+        if n and n not in names:
+            names.add(n)
             out.append({
-                "name": d["name"], "url": (d.get("url") or "").strip(), "origin": "scoperta",
-                "city": d.get("city", ""), "focus": d.get("focus", []),
+                "name": n, "url": (d.get("url") or "").strip(), "origin": "scoperta",
+                "kind": d.get("kind", "studio"), "country": d.get("country", ""),
+                "city": d.get("city", ""), "topics": d.get("topics", []),
                 "note": d.get("note", ""), "found": d.get("found", ""),
             })
     return out
@@ -237,21 +249,52 @@ def trim(items):
     return out
 
 
+def persist(items, created, base_new, state, infos):
+    save(ITEMS, trim(created + items))
+    save(NEW, base_new + created)
+    save(STATE, state)
+    save(STUDIOS, infos)
+
+
 def main():
     state = load(STATE, {})
     items = load(ITEMS, [])
+    base_new = load(NEW, [])
+    previous = {s["name"]: s for s in load(STUDIOS, [])}
     known_ids = {i["id"] for i in items}
-    created, studios = [], []
+    created = []
     now = datetime.now(timezone.utc).isoformat()
 
+    infos = []
     for w in studio_list():
-        name, url = w["name"], w["url"]
-        info = dict(w)
-        info.update({"status": None, "mode": "nessuno", "pages": 0, "checked": now, "complete": False, "pending": 0})
-        studios.append(info)
+        info = dict(previous.get(w["name"], {}))
+        info.update(w)
+        info.setdefault("status", None)
+        info.setdefault("mode", "nessuno")
+        info.setdefault("pages", 0)
+        info.setdefault("complete", False)
+        info.setdefault("pending", 0)
+        infos.append(info)
+    infos.sort(key=lambda i: state.get(i["name"], {}).get("last", ""))
+
+    t0 = time.monotonic()
+    for info in infos:
+        if time.monotonic() - t0 > MAX_RUN_SECONDS:
+            print("Tempo massimo raggiunto: gli studi rimanenti alla prossima esecuzione.")
+            break
+        if len(created) >= MAX_TOTAL:
+            print("Limite di pagine per esecuzione raggiunto: si continua alla prossima.")
+            break
+        name = info["name"]
+        url = (info.get("url") or "").strip()
+        is_mag = info.get("kind") == "rivista"
+        stype = "rivista" if is_mag else "studio"
+        info["checked"] = now
+        state.setdefault(name, {})["last"] = now
         if not url:
             print(name + ": sito non indicato")
             continue
+        studio_start = time.monotonic()
         try:
             home = get(url)
             if not home:
@@ -286,6 +329,7 @@ def main():
                 continue
 
             st = state.get(name, {})
+            first = "known" not in st
             old = list(st.get("known", []))
             old_set = set(old)
             fails = dict(st.get("fails", {}))
@@ -293,11 +337,13 @@ def main():
 
             remaining = [c for c in selected if h10(c[0]) not in old_set]
             remaining.sort(key=lambda c: c[1] or "", reverse=True)
-            pool = remaining[:MAX_PER_STUDIO]
+            mag_first = is_mag and first
+            pool = remaining[:MAG_FIRST] if mag_first else remaining[:MAX_PER_STUDIO]
+            fallback = UNDATED if (catalog_mode and not is_mag) else now
 
             processed, count = set(), 0
             for link, lm in pool:
-                if len(created) >= MAX_TOTAL:
+                if len(created) >= MAX_TOTAL or time.monotonic() - studio_start > MAX_STUDIO_SECONDS:
                     break
                 hh = h10(link)
                 if item_id(link) in known_ids:
@@ -309,12 +355,12 @@ def main():
                     if fails[hh] >= 3:
                         processed.add(hh)
                     continue
-                date = pi["date"] or parse_date(lm) or (UNDATED if catalog_mode else now)
+                date = pi["date"] or parse_date(lm) or fallback
                 text = pi["title"] + " " + pi["summary"] + " " + urlparse(link).path.replace("-", " ").replace("/", " ")
                 item = {
                     "id": item_id(link),
                     "source": name,
-                    "source_type": "studio",
+                    "source_type": stype,
                     "title": pi["title"],
                     "link": link,
                     "date": date,
@@ -323,6 +369,7 @@ def main():
                     "tags": [],
                     "studios": [name],
                     "topics": classify(text),
+                    "tv": TOPICS_VERSION,
                 }
                 created.append(item)
                 known_ids.add(item["id"])
@@ -330,22 +377,23 @@ def main():
                 count += 1
                 time.sleep(0.3)
 
+            if mag_first:
+                processed |= {h10(c[0]) for c in remaining}
             left = [c for c in remaining if h10(c[0]) not in processed]
             complete = len(left) == 0
             fresh = [x for x in processed if x not in old_set]
-            state[name] = {"known": (old + fresh)[-MAX_KNOWN:], "fails": fails, "complete": complete, "mode": mode}
+            state[name] = {"known": (old + fresh)[-MAX_KNOWN:], "fails": fails,
+                           "complete": complete, "mode": mode, "last": now}
             info["complete"] = complete
             info["pending"] = len(left)
             print(name + ": " + mode + " | " + str(len(selected)) + " pagine | nuovi: " + str(count)
                   + (" | restano " + str(len(left)) if left else " | catalogo completo"))
         except Exception as ex:
             print("ERRORE su " + name + ": " + str(ex)[:100])
+        finally:
+            persist(items, created, base_new, state, infos)
 
-    items = trim(created + items)
-    save(ITEMS, items)
-    save(NEW, load(NEW, []) + created)
-    save(STATE, state)
-    save(STUDIOS, studios)
+    persist(items, created, base_new, state, infos)
     print("Progetti nuovi dai siti degli studi: " + str(len(created)))
 
 
