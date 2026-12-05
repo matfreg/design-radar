@@ -11,10 +11,13 @@ concurrency:
   group: data-update
   cancel-in-progress: false
 
+env:
+  PYTHONUNBUFFERED: "1"
+
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,15 +28,24 @@ jobs:
         run: python scripts/discover_studios.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Salva le scoperte
+        if: always()
+        run: |
+          git config user.name "design-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --staged --quiet || (git commit -m "Scoperte" && git pull --rebase && git push)
       - name: Monitora i siti degli studi
         run: python scripts/monitor_sites.py
         continue-on-error: true
-      - name: Salva i dati
+      - name: Salva il monitoraggio
+        if: always()
         run: |
           mkdir -p docs/data
-          cp data/items.json docs/data/items.json
+          cp data/items.json docs/data/items.json || true
           cp data/studios.json docs/data/studios.json || true
+          cp sources.json docs/data/sources.json
           git config user.name "design-radar-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data docs/data
-          git diff --staged --quiet || (git commit -m "Scoperte e dati aggiornati" && git push)
+          git diff --staged --quiet || (git commit -m "Monitoraggio" && git pull --rebase && git push)
