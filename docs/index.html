@@ -35,9 +35,12 @@ button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .fav{margin-top:auto;align-self:flex-start;padding:4px 12px}
 .studios{display:flex;flex-wrap:wrap;gap:4px}
 .badge{font-size:12px;background:var(--accent);color:#fff;border-radius:999px;padding:2px 8px}
+.badge.cat{background:var(--line);color:var(--fg)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
 .row a,.row button{padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px}
 .warn{color:var(--accent)}
+.muted{color:var(--muted);font-size:13px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:24px}
 #status{text-align:center;color:var(--muted);margin:16px}
 #more{display:block;margin:8px auto 24px}
 </style>
@@ -48,11 +51,23 @@ button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   <div class="tabs">
     <button id="tabFeed" class="on">Feed</button>
     <button id="tabStudi">Studi</button>
+    <button id="tabScoperte">Scoperte</button>
   </div>
   <div class="controls">
     <input id="q" type="search" placeholder="Cerca…">
+    <select id="cat">
+      <option value="">Tutte le categorie</option>
+      <option value="graphic">Graphic design</option>
+      <option value="branding">Branding</option>
+      <option value="editorial">Editorial</option>
+      <option value="print">Print</option>
+      <option value="uxui">UX/UI</option>
+      <option value="exhibition">Exhibition design</option>
+      <option value="comunicazione">Comunicazione</option>
+    </select>
     <select id="src"><option value="">Tutte le fonti</option></select>
     <select id="std"><option value="">Tutti gli studi</option></select>
+    <button id="relBtn" class="on">Solo pertinenti</button>
     <button id="favBtn">♥ Preferiti</button>
   </div>
 </header>
@@ -62,6 +77,7 @@ button.on{background:var(--accent);border-color:var(--accent);color:#fff}
   <button id="more" hidden>Carica altri</button>
 </div>
 <section id="studiView" class="grid" hidden></section>
+<section id="discView" class="grid" hidden></section>
 <script src="app.js"></script>
 </body>
 </html>
