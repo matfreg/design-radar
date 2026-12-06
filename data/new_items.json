@@ -42,5 +42,1821 @@
   "studios": [],
   "topics": [],
   "tv": 2
+ },
+ {
+  "id": "8158c7c011f97684",
+  "source": "Landor",
+  "source_type": "studio",
+  "title": "お問い合わせ",
+  "link": "https://landor.com/ja/contact-us",
+  "date": "2026-06-19T00:00:00+00:00",
+  "summary": "Find your local studio and get in touch",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Landor"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "c60054cca575e1f4",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Jersey Design Season 23/24",
+  "link": "https://bureauborsche.com/projects/athens-kallithea-fc/jersey-design-season-23-24",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/athens-kallithea-fc/jersey-design-season-23-24/769ab905ef-1711121502/24-jersey-9-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "742fb03acb351344",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Jersey Design Season 22/23",
+  "link": "https://bureauborsche.com/projects/athens-kallithea-fc/jersey-design-season-22-23",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/athens-kallithea-fc/jersey-design-season-22-23/c40bbadbe2-1711118227/23-jersey-9-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "d9b50ad36a05bd65",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/athens-kallithea-fc/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/athens-kallithea-fc/visual-identity/50ccb796ce-1711098926/bureau-borsche-branding-4-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "ec670dec9a702749",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/visual-identity/5a4d35f86a-1710945588/bureau-borsche-julia-stoschek-foundation-redesign-1-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "d547b26b7b80b3f1",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – What A Wonderful World: An Audiovisual Poem",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/what-a-wonderful-world-an-audiovisual-poem",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/what-a-wonderful-world-an-audiovisual-poem/b2f8e17c52-1782128055/5_jsf_la_ig19-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "0eab153cc6109753",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – a fire in my belly",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/a-fire-in-my-belly",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/a-fire-in-my-belly/47dff7a53d-1710776672/bb_stoschek_afimb_3-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "92d95ca9c07db87a",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – at dawn",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/at-dawn",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/at-dawn/cecb6d19eb-1710925042/bb_stoschek_atdawn_21.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "cab5d65d1489c9e2",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Ulyssees Jenkins",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/ulyssees-jenkins",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/ulyssees-jenkins/dfa6494b32-1711013322/bureau-borsche-julia-stoschek-foundation-ulyssees-jenkins-32.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "a6d5ab1b0e4dfd0a",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Unbound",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/unbound",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/unbound/1fb6fa5366-1710942265/bb_stoschek_unbound_2-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "57efefb612d8a862",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Digital Diaries",
+  "link": "https://bureauborsche.com/projects/julia-stoschek-foundation/digital-diaries",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/julia-stoschek-foundation/digital-diaries/26b71b041c-1725443680/bureau-borsche-digital-diaries-27-1440x.png",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "60cb3ed7accd8ad6",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – 49th Issue Summer 2026",
+  "link": "https://bureauborsche.com/projects/032c/49th-issue-summer-2026",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/032c/49th-issue-summer-2026/2e48e58dfb-1783606790/bureau-borsche-49th-issue-summer-2026-46.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "e5a0000157f82e31",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – EROS Summer 2026",
+  "link": "https://bureauborsche.com/projects/032c/eros-summer-2026",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "37882b7309c69870",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – SS26/27 - Sexy",
+  "link": "https://bureauborsche.com/projects/numero-berlin/ss26-27-sexy",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/ss26-27-sexy/1c83bc5adc-1782307903/heels-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "275a228d89309113",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – FW25/26 - Visionary",
+  "link": "https://bureauborsche.com/projects/numero-berlin/fw25-26-visionary",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/fw25-26-visionary/0605403f78-1766482421/26-visionary-2-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "1563bfaa16f26458",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – SS25/26 – Kampf",
+  "link": "https://bureauborsche.com/projects/numero-berlin/ss25-26-kampf",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/ss25-26-kampf/5d294723ed-1751635323/26-kampf-26.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "7a3a801fe17b40d3",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – FW24/25 – Glück",
+  "link": "https://bureauborsche.com/projects/numero-berlin/fw24-25-gluck",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/fw24-25-gluck/ea3f04151b-1736763166/25-gluck-5-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "39745a353c5a4a06",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – SS24 – Passion",
+  "link": "https://bureauborsche.com/projects/numero-berlin/ss24-passion",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/ss24-passion/b6da7be469-1716997674/bureau-borsche-ss24-3-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "c231ac0de7ea4b9e",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – FW23/24 – Futurism",
+  "link": "https://bureauborsche.com/projects/numero-berlin/fw23-24-futurism",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/fw23-24-futurism/b6d44dbd1f-1713951534/bureau-borsche-future-116.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "a852f557b30e8971",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – SS23 – Minimalismus",
+  "link": "https://bureauborsche.com/projects/numero-berlin/ss23-minimalismus",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/ss23-minimalismus/30e9c21b85-1710922184/dscf8964-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "12627c24d9aa4f4d",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – FW22/23 – Love",
+  "link": "https://bureauborsche.com/projects/numero-berlin/fw22-23-love",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/fw22-23-love/427138f853-1710862233/dscf8900-1440x.png",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "b8c0b700e8331f16",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – SS22 – Empathie",
+  "link": "https://bureauborsche.com/projects/numero-berlin/ss22-empathie",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/numero-berlin/ss22-empathie/400fc5ccc9-1710769623/post_1_numero16_slide1-1-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "2e9d3cebe82aa7cc",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Issue III – TIME",
+  "link": "https://bureauborsche.com/projects/stxdyoz/issue-iii-time",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "1f5030f368f6c61a",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Issue II – Amore",
+  "link": "https://bureauborsche.com/projects/stxdyoz/issue-ii-amore",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/stxdyoz/issue-ii-amore/018bad101e-1710951301/dscf6029-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "a4911a06b7b4d23f",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Issue I",
+  "link": "https://bureauborsche.com/projects/stxdyoz/issue-i",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/stxdyoz/issue-i/fab1ea2983-1710952961/dsc_0673-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "bdc569cad20f65ed",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics FW22/23",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-fw22-23",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/collection-graphics-fw22-23/bef196ae54-1714055382/23-6.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "dbffb3ba342f813d",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics SS22",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-ss-22",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/collection-graphics-ss-22/4a8875e684-1712240673/bureau-borsche-ss-2022-51-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "572c9e1a751149f5",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – The North Face FW21/22",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/the-north-face-fw21-22",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/the-north-face-fw21-22/12a64c8223-1712244271/bureau-borsche-the-north-face-fw-2021-3-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "61a2c6309d551b5c",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics FW21/22",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-fw-21-22",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "4400a1c86973ccb6",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics SS21",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-ss21",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/collection-graphics-ss21/79efcdc4e6-1712327923/fw-2021-235.mp4",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "7dd8b1b4816e7883",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics FW20/21",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-fw20-21",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/collection-graphics-ss20/a70d1bc25a-1712138399/fw-2020-13-1440x.png",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "b9dd884fdbd154f1",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Collection Graphics SS20",
+  "link": "https://bureauborsche.com/projects/supreme-new-york/collection-graphics-ss20",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/supreme-new-york/collection-graphics-ss20/557f1b6e2a-1712138368/fw-2020-2-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "cca2457be6d8552f",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Jersey Design Season 23/24",
+  "link": "https://bureauborsche.com/projects/venezia-fc/jersey-design-season-23-24",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/venezia-fc/jersey-design-season-23-24/3710deb4c4-1711012026/24-7-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "7021fbd920891e1f",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Jersey Design Season 22/23",
+  "link": "https://bureauborsche.com/projects/venezia-fc/jersey-design-season-22-23",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/venezia-fc/jersey-design-season-22-23/f0218edff8-1711030855/23-32-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "e9697c471bf85006",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/venezia-fc/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/venezia-fc/visual-identity/8de4f3c48f-1710842374/stadion-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "1d3f69abbf95b806",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Best of Covers",
+  "link": "https://bureauborsche.com/projects/zeit-magazin/best-of-covers",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/zeit-magazin/best-of-covers/1f285f7ac5-1713776585/bureau-borsche-best-of-covers-389-1440x.gif",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "851508e09928a153",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/rc-deportivo/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/rc-deportivo/visual-identity/d4b4837aea-1782293455/bureau-borsche-visual-identity-4-1440x.gif",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "157c2d307dee2b0f",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/balenciaga/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/balenciaga/visual-identity/5bffe7eaab-1711557413/bureau-borsche-visual-identity-30-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "d33d4afd70d3de4f",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/farfetch/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/farfetch/visual-identity/6a27aabbb3-1711619215/bureau-borsche-farfetch-2-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "efb90be30cdcb645",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/medea/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/medea/visual-identity/fdafe3a970-1713793112/bureau-borsche-medea-30-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "910efab698611ae3",
+  "source": "Bureau Borsche",
+  "source_type": "studio",
+  "title": "BUREAU BORSCHE – Visual Identity",
+  "link": "https://bureauborsche.com/projects/rimowa/visual-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "",
+  "image": "https://bureauborsche.com/media/pages/projects/rimowa/visual-identity/62bccb0f35-1711620777/bureau-borsche-rimowa-5-1440x.jpg",
+  "tags": [],
+  "studios": [
+   "Bureau Borsche"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "6bbe235e140b007a",
+  "source": "KesselsKramer",
+  "source_type": "studio",
+  "title": "WOMEN Inc. - Limited view",
+  "link": "https://kesselskramer.com/project/women-inc-beperktzicht",
+  "date": "2018-11-29T14:02:59+00:00",
+  "summary": "View the WOMEN Inc. - Limited view project by KesselsKramer.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "KesselsKramer"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "8777d468d55d1b31",
+  "source": "KesselsKramer",
+  "source_type": "studio",
+  "title": "WOMEN Inc. - Migraine",
+  "link": "https://kesselskramer.com/project/women-inc-migraine",
+  "date": "2018-11-29T14:49:48+00:00",
+  "summary": "View the WOMEN Inc. - Migraine project by KesselsKramer.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "KesselsKramer"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "2e605c2a5513ea7c",
+  "source": "Interbrand",
+  "source_type": "studio",
+  "title": "Sydney Opera House: A Brand to Match an Iconic Building",
+  "link": "https://interbrand.com/work/sydney-opera-house/",
+  "date": "2025-10-08T04:32:02+00:00",
+  "summary": "Interbrand created Shifting Perspectives, a brand idea and flexible identity system that shows there's much more to the Sydney Opera House than opera.",
+  "image": "https://d338ucc43w64ir.cloudfront.net/wp-content/uploads/2026/10/21145802/og_image-concept-1.jpg",
+  "tags": [],
+  "studios": [
+   "Interbrand"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "274c28a2622bee1b",
+  "source": "Interbrand",
+  "source_type": "studio",
+  "title": "Sephora: Building the Store That Changed Beauty Retail",
+  "link": "https://interbrand.com/work/sephora/",
+  "date": "2025-10-02T21:31:21+00:00",
+  "summary": "Sephora and Interbrand turned beauty halls into fun places to experiment and play, building the store experience that changed beauty retail.",
+  "image": "https://d338ucc43w64ir.cloudfront.net/wp-content/uploads/2026/10/21145802/og_image-concept-1.jpg",
+  "tags": [],
+  "studios": [
+   "Interbrand"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "05d56c236f68a425",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Club YLA",
+  "link": "https://studiodumbar.com/work/club-yla",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "d1c4876eb6f511d2",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "D&AD Festival 2020",
+  "link": "https://studiodumbar.com/work/imagine-everything-d-ad",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "3cf385c8024fc9b5",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Museum Panorama Mesdag",
+  "link": "https://studiodumbar.com/work/museum-panorama-mesdag",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "7ae022b43934d167",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "DEMO 2019",
+  "link": "https://studiodumbar.com/work/demo",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "6c131d12c6fa18e5",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Request",
+  "link": "https://studiodumbar.com/work/request",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "9dd3fcdcb32cb135",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Cities in Motion",
+  "link": "https://studiodumbar.com/work/cities-in-motion",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "1861de0fbd325ce4",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Dutch national police",
+  "link": "https://studiodumbar.com/work/dutch-police",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "9d1b81ab7da26403",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Amsterdam Sinfonietta",
+  "link": "https://studiodumbar.com/work/amsterdam-sinfonietta-identity",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "b620d96f59b43881",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Club Brugge",
+  "link": "https://studiodumbar.com/work/club-brugge",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "cfb27443f91d38bf",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "DVDW",
+  "link": "https://studiodumbar.com/work/dvdw",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "881551fee57a823b",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Rijksmuseum van Oudheden",
+  "link": "https://studiodumbar.com/work/rijksmuseum-van-oudheden",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "7f5c86306797cb4b",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "VBMS",
+  "link": "https://studiodumbar.com/work/vbms",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "4b205d8cc46600f1",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Van Gogh Museum",
+  "link": "https://studiodumbar.com/work/24-vincent-van-gogh-museum",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "2e6710f69f4999a0",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Alzheimer Nederland",
+  "link": "https://studiodumbar.com/work/28-alzheimer-nederland",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "b491a63f1624cbcd",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "NEMO Science Museum",
+  "link": "https://studiodumbar.com/work/nemo",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "dbb68de3a4fb89c0",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Boskalis",
+  "link": "https://studiodumbar.com/work/boskalis",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "73f42e79fa196ad6",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Amsterdam Sinfonietta",
+  "link": "https://studiodumbar.com/work/amsterdam-sinfonietta",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "42401ddb48a81ac2",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Big Mile",
+  "link": "https://studiodumbar.com/work/big-mile",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "157eca87d225625c",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "NPO, Netherlands Public Broadcasting",
+  "link": "https://studiodumbar.com/work/netherlands-public-broadcasting-npo",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "24e8d22cf58a66c1",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Mauritshuis",
+  "link": "https://studiodumbar.com/work/mauritshuis",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "5d6f68a6d5ff8af8",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "The Dutch Government",
+  "link": "https://studiodumbar.com/work/the-dutch-government",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "91351189174fc832",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Transavia airlines",
+  "link": "https://studiodumbar.com/work/transavia-rebranding",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "branding",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "79dfe1a9e2f46bad",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Avans+ higher education",
+  "link": "https://studiodumbar.com/work/avansplus",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "331a6812d1eeac37",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Jeugdfonds Sport & Cultuur",
+  "link": "https://studiodumbar.com/work/jeugdfonds-sport-cultuur",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "dbdaa271cbc63627",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Chelsea Nike Megastore",
+  "link": "https://studiodumbar.com/work/chelsea-nike-megastore",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "36f36b08f2df13a3",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "EU Presidency",
+  "link": "https://studiodumbar.com/work/eunl",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "e2352d34c9bed8fe",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "University of Twente",
+  "link": "https://studiodumbar.com/work/university-of-twente",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "6fc119207cf1158f",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Rotterdam Partners",
+  "link": "https://studiodumbar.com/work/rotterdam-partners",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "4e4da618cfcb41e7",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "South Korean Road Signage",
+  "link": "https://studiodumbar.com/work/south-korean-road-signage",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "exhibition",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "514c255e1aed6710",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Hong Kong Polytechnic University",
+  "link": "https://studiodumbar.com/work/polytechnic-university-school-of-design",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "345ad03381f8fbf6",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Creatie magazine",
+  "link": "https://studiodumbar.com/work/creatie-personality-brands-issue",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "67e966b580e56550",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Pulchri Studio artist society",
+  "link": "https://studiodumbar.com/work/pulchri-studio",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "734a30c6d5b22854",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "AG2R LA MONDIALE insurances",
+  "link": "https://studiodumbar.com/work/ag2r-la-mondiale",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "84c723dba793d894",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "ATypI typographic association",
+  "link": "https://studiodumbar.com/work/atypi",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "typography",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "a5797fc8b6dbf05d",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Randstad global HR services",
+  "link": "https://studiodumbar.com/work/randstad",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "27dbb8cbc9e276ee",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "European Design Festival",
+  "link": "https://studiodumbar.com/work/european-design-festival",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "eb0e49a54e72177f",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "a.s.r. insurances",
+  "link": "https://studiodumbar.com/work/asr",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "d186970bdb3a1326",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "TNT headquarters",
+  "link": "https://studiodumbar.com/work/tnt-green-office",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "b3a671c58aee130a",
+  "source": "Studio Dumbar",
+  "source_type": "studio",
+  "title": "Delft City Marketing",
+  "link": "https://studiodumbar.com/work/delft-city-marketing",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Studio Dumbar/DEPT® creates bespoke identities, specialising in visual design, motion design, sound and creative coding.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Studio Dumbar"
+  ],
+  "topics": [
+   "graphic",
+   "motion"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "d7068febbac71275",
+  "source": "Wolff Olins",
+  "source_type": "studio",
+  "title": "Work — The Met — Visual Identity and more",
+  "link": "https://www.wolffolins.com/work/the-met",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Bringing art to everyone",
+  "image": "https://images.ctfassets.net/4rnblstkg79m/5eomsMpP8bYgVXuaIOdxhj/0083765dcd0107d53eeab2d8f102e2d0/The_Met_Case_Study_02.jpg",
+  "tags": [],
+  "studios": [
+   "Wolff Olins"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "6c238a7c5784c5a6",
+  "source": "Wolff Olins",
+  "source_type": "studio",
+  "title": "Work — Hyundai Card — Brand Strategy and more",
+  "link": "https://www.wolffolins.com/work/hyundai-card",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Staying ahead of Seoul",
+  "image": "https://images.ctfassets.net/4rnblstkg79m/4fNbAAQBxq8f0yGixhMnCq/57fdee3ba1b7422493b2b6d0728ed060/1_Hyundai_Card.jpg",
+  "tags": [],
+  "studios": [
+   "Wolff Olins"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "5f203e25b736fa69",
+  "source": "Wolff Olins",
+  "source_type": "studio",
+  "title": "Work — Mercedes-AMG Petronas F1 Team — Visual Identity and more",
+  "link": "https://www.wolffolins.com/work/mercedes-amg-petronas-f1-team",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "All in: building a team identity and performance-driven mindset",
+  "image": "https://images.ctfassets.net/4rnblstkg79m/5eipAue4ir17AGeeOFiyZW/092fd17488f16281fa068d4a4f0c133a/01_Lewis.png",
+  "tags": [],
+  "studios": [
+   "Wolff Olins"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "bc9ebaca624b694d",
+  "source": "Wolff Olins",
+  "source_type": "studio",
+  "title": "Work — TikTok — Brand Strategy and more",
+  "link": "https://www.wolffolins.com/work/tiktok",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Fuelling the world’s fastest growing entertainment brand",
+  "image": "https://images.ctfassets.net/4rnblstkg79m/4OF2zrhN5rRCsvYMbn3QuV/3e446bdf0f134acada7cae9de0989502/LinkedIn_cover_-_2.jpg",
+  "tags": [],
+  "studios": [
+   "Wolff Olins"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "35338bb82f9f9cc8",
+  "source": "Wolff Olins",
+  "source_type": "studio",
+  "title": "Work — Uber — Brand Strategy and more",
+  "link": "https://www.wolffolins.com/work/uber",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "From app to mobility company",
+  "image": "https://images.ctfassets.net/4rnblstkg79m/4mVkY4nRXNsK3V2jvKgu96/44e59281e5f219c826b88aedcd5e1157/WO_Uber_Case_Study_03.png",
+  "tags": [],
+  "studios": [
+   "Wolff Olins"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "aefd789e0fd6e228",
+  "source": "Koto",
+  "source_type": "studio",
+  "title": "Case studies and impactful partnerships at Koto  | Koto",
+  "link": "https://koto.studio/work/partnerships",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "See how Koto pushes boundaries with ambitious ideas, working with innovative businesses to create bold work and lasting partnerships.",
+  "image": "https://cdn.sanity.io/images/sbsn7wuy/production/5ca8fb4194fcd82fbe6b83b6d701f1f8cfc7f163-1200x630.png",
+  "tags": [],
+  "studios": [
+   "Koto"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "ffe14f97cb53241c",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "lft-etica",
+  "link": "https://www.leftloft.com/case-study/lft-etica",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "We love to create new fonts. And she's our favorite.",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [
+   "type"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "3e809ca6d3846b9c",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "lft-etica-mono",
+  "link": "https://www.leftloft.com/case-study/lft-etica-mono",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "A monospaced font joined the moralist type family",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [
+   "type"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "bcaba1fdc762bcca",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "lft-etica-sheriff",
+  "link": "https://www.leftloft.com/case-study/lft-etica-sheriff",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "The moralist typefamily goes West.",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "34886dab6ae1d39e",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "lft-iro-sans",
+  "link": "https://www.leftloft.com/case-study/lft-iro-sans",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Complex challenges solved by one expansive family.",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "1a338487909ff428",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "rakuten-website",
+  "link": "https://www.leftloft.com/case-study/rakuten-website",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Best-In-Class Digital Marketing Solutions",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "6e17779b00740bf6",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "sel-ongoing-political-communication",
+  "link": "https://www.leftloft.com/case-study/sel-ongoing-political-communication",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "We compose the political present with Sinistra Ecologia e Libertà.",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "b463898d3c1842da",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "expo-city-events",
+  "link": "https://www.leftloft.com/case-study/expo-city-events",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "A passport for the city: this is what we have created working on the 2015 Expo City Events Guide.",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "11683c4dc589f8fd",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "triennale-design-museum-5-grafica-italiana",
+  "link": "https://www.leftloft.com/case-study/triennale-design-museum-5-grafica-italiana",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Rebranding and communication campaign",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [
+   "graphic",
+   "branding",
+   "adv"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "a87a648c33639dcc",
+  "source": "Leftloft",
+  "source_type": "studio",
+  "title": "beyond-an-exhibition-on-epic-tales",
+  "link": "https://www.leftloft.com/case-study/beyond-an-exhibition-on-epic-tales",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Curatorial for Salini-Impregilo",
+  "image": "http://www.leftloft.com/workspace/new_static/img/leftloft-social.png",
+  "tags": [],
+  "studios": [
+   "Leftloft"
+  ],
+  "topics": [
+   "exhibition"
+  ],
+  "tv": 2
+ },
+ {
+  "id": "774497b460710b9f",
+  "source": "Atelier Brückner",
+  "source_type": "studio",
+  "title": "ATELIER BRÜCKNER",
+  "link": "https://www.atelier-brueckner.com/de/kontakt",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "ATELIER BRÜCKNER",
+  "image": "http://relaunch.atelier-brueckner.com/opengraph-image.png",
+  "tags": [],
+  "studios": [
+   "Atelier Brückner"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "99577890ac14a472",
+  "source": "Atelier Brückner",
+  "source_type": "studio",
+  "title": "ATELIER BRÜCKNER",
+  "link": "https://www.atelier-brueckner.com/de/presse-uebersicht",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "ATELIER BRÜCKNER",
+  "image": "http://relaunch.atelier-brueckner.com/opengraph-image.png",
+  "tags": [],
+  "studios": [
+   "Atelier Brückner"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "bffaab441f3f2cae",
+  "source": "Hiruki Studio",
+  "source_type": "studio",
+  "title": "Sala Rekalde Facility Report, Bilbao · Hiruki studio",
+  "link": "https://hirukistudio.com/en/projects/facility-report-rekalde",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Preparation of the Facility Report for Sala Rekalde in Bilbao: the technical, security and conservation conditions of the gallery for hosting loaned works.",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Hiruki Studio"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "9d26de24a83b2a19",
+  "source": "MOST",
+  "source_type": "studio",
+  "title": "Archive - MOST",
+  "link": "https://www.themost.it/en/archive/",
+  "date": "2024-01-23T15:37:02+00:00",
+  "summary": "",
+  "image": "https://www.themost.it/wp-content/uploads/2024/08/MOST-Image.png",
+  "tags": [],
+  "studios": [
+   "MOST"
+  ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "6b0b07754f178cd7",
+  "source": "Emmaboshi studio",
+  "source_type": "studio",
+  "title": "Luca Stoppioni · Emmaboshi studio",
+  "link": "https://emmaboshi.net/progetti/luca-stoppioni",
+  "date": "2000-01-01T00:00:00+00:00",
+  "summary": "Identità visiva e progetto del sito per un text designer · Emmaboshi studio",
+  "image": null,
+  "tags": [],
+  "studios": [
+   "Emmaboshi studio"
+  ],
+  "topics": [
+   "branding"
+  ],
+  "tv": 2
  }
 ]

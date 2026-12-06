@@ -1,5 +1,997 @@
 [
  {
+  "name": "Landor",
+  "url": "https://landor.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 100,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Stati Uniti",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "complete": false,
+  "pending": 92
+ },
+ {
+  "name": "Bureau Borsche",
+  "url": "https://bureauborsche.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 100,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Germania",
+  "topics": [
+   "graphic",
+   "branding",
+   "editorial",
+   "typography"
+  ],
+  "complete": false,
+  "pending": 20
+ },
+ {
+  "name": "KesselsKramer",
+  "url": "https://www.kesselskramer.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 506,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Paesi Bassi",
+  "topics": [
+   "adv",
+   "branding",
+   "editorial"
+  ],
+  "complete": false,
+  "pending": 496
+ },
+ {
+  "name": "Studio Dia",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Patryk Hardziej",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "designer",
+  "country": "Polonia",
+  "topics": [
+   "graphic",
+   "typography"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Neville Brody",
+  "url": "https://www.researchstudios.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 15,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "designer",
+  "country": "Regno Unito",
+  "topics": [
+   "graphic",
+   "typography",
+   "type",
+   "branding",
+   "editorial"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Studio FM Milano",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Interbrand",
+  "url": "https://interbrand.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 17,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Stati Uniti",
+  "topics": [
+   "branding"
+  ],
+  "complete": false,
+  "pending": 8
+ },
+ {
+  "name": "Studio Dumbar",
+  "url": "https://www.studiodumbar.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 79,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Paesi Bassi",
+  "topics": [
+   "branding",
+   "graphic",
+   "motion",
+   "uxui"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "FIONDA",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Mstudio",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Metodo",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Holbein and Partners",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Wolff Olins",
+  "url": "https://www.wolffolins.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 22,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "complete": false,
+  "pending": 6
+ },
+ {
+  "name": "Superunion",
+  "url": "https://www.superunion.com/",
+  "status": "errore",
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "branding"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Base Design",
+  "url": "https://base-design.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Belgio",
+  "topics": [
+   "branding",
+   "graphic",
+   "motion"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Johnson Banks",
+  "url": "https://johnsonbanks.co.uk/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 86,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "complete": false,
+  "pending": 86
+ },
+ {
+  "name": "Experimental Jetset",
+  "url": "https://www.experimentaljetset.nl/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 1,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Paesi Bassi",
+  "topics": [
+   "graphic",
+   "typography",
+   "editorial"
+  ],
+  "complete": false,
+  "pending": 1
+ },
+ {
+  "name": "Sagmeister & Walsh",
+  "url": "https://sagmeisterwalsh.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 3,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Stati Uniti",
+  "topics": [
+   "graphic",
+   "branding",
+   "adv"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Why Not Associates",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "graphic",
+   "typography"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Irma Boom",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "designer",
+  "country": "Paesi Bassi",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Koto",
+  "url": "https://koto.studio/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 40,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "branding",
+   "uxui",
+   "motion"
+  ],
+  "complete": false,
+  "pending": 33
+ },
+ {
+  "name": "Mucho",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Spagna",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Leftloft",
+  "url": "https://www.leftloft.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 49,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [
+   "graphic",
+   "branding",
+   "editorial"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Studio Temp",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Tassinari/Vetta",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Migliore+Servetto",
+  "url": "https://www.miglioreservetto.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Studio Azzurro",
+  "url": "https://www.studioazzurro.com/",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [
+   "exhibition",
+   "motion"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Atelier Brückner",
+  "url": "https://www.atelier-brueckner.com/",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 29,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Germania",
+  "topics": [
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 26
+ },
+ {
+  "name": "Ralph Appelbaum Associates",
+  "url": "https://www.raa.com/",
+  "status": "errore",
+  "mode": "pagina",
+  "pages": 12,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Stati Uniti",
+  "topics": [
+   "exhibition"
+  ],
+  "complete": true,
+  "pending": 0
+ },
+ {
+  "name": "Gallagher & Associates",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Stati Uniti",
+  "topics": [
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "Space & Interaction",
+  "url": "",
+  "status": null,
+  "mode": "nessuno",
+  "pages": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Italia",
+  "topics": [
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 0
+ },
+ {
+  "name": "KINN Studio",
+  "url": "https://kinnstudio.dk/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Danimarca",
+  "city": "",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 16,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Laura Bello Studio",
+  "url": "https://www.laurabellostudio.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Padova",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Atelier DE_VISION",
+  "url": "https://de-vision.hu/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Ungheria",
+  "city": "",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Visch Scenography Design",
+  "url": "https://visch.space/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Svizzera",
+  "city": "Basilea / Zurigo",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "studio neospektiv",
+  "url": "https://neospektiv.de/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Germania",
+  "city": "",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Hiruki Studio",
+  "url": "https://hirukistudio.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Spagna",
+  "city": "Donostia-San Sebastián",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 41,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Studio ITS",
+  "url": "https://studioits.ch/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Svizzera",
+  "city": "",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 2,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Museographia",
+  "url": "https://www.museographia.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Spagna",
+  "city": "Siviglia",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 40,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "UXUI",
+  "url": "https://uxui.ee/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Estonia",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 3,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "PUOI Studio",
+  "url": "https://puoistudio.nl/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Paesi Bassi",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 20,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Little Studio",
+  "url": "https://little.studio/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "MOST",
+  "url": "https://www.themost.it/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 42,
+  "complete": false,
+  "pending": 1,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Emmaboshi studio",
+  "url": "https://emmaboshi.net/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 33,
+  "complete": false,
+  "pending": 30,
+  "checked": "2026-12-06T06:48:16.749427+00:00"
+ },
+ {
+  "name": "Design Studio Milano",
+  "url": "https://designstudiomilano.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Milano",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "VANTA",
+  "url": "https://digitalvanta.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "nessuno",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Tüpokompanii",
+  "url": "https://www.typokompanii.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Estonia",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 13,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Overtype Foundry",
+  "url": "https://www.overtypefoundry.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 2,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Obrysy Type Studio",
+  "url": "https://obrysy.xyz/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 66,
+  "complete": false,
+  "pending": 60,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "MULU OFFICE",
+  "url": "https://muluoffice.online/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Taiwan",
+  "city": "New Taipei City",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Piccolo studio di editoria e book design fondato da due artisti visivi, che sperimenta su come trasformare le immagini in pagine e ha pubblicato nel 2025 un libro fotografico sul Tokyo Art Book Fair.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Sparks Edition",
+  "url": "https://sparksedition.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Corea del Sud",
+  "city": "Seoul",
+  "topics": [
+   "graphic",
+   "editorial",
+   "branding"
+  ],
+  "note": "Studio di graphic design e arte con un ampio portfolio di libri d'artista, fumetti, riviste e album, con progetti per autori coreani indipendenti.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Soi Books Studio",
+  "url": "https://www.soibooks.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Thailandia",
+  "city": "Bangkok",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio di editoria e book design che segue sviluppo editoriale, progetto e produzione, dal fotolibro di strada a serie A6 su artisti indipendenti, fino a un titolo per Rizzoli Universe nel 2025.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 85,
+  "complete": false,
+  "pending": 83,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Gráfion Estúdio Editorial",
+  "url": "https://www.grafion.com.br/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Brasile",
+  "city": "Belo Horizonte",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio brasiliano specializzato in design di libri, che cura progetto grafico, copertina, impaginazione e produzione, con un portfolio che mescola libri letterari, scientifici e cataloghi.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 33,
+  "complete": false,
+  "pending": 11,
+  "checked": "2026-12-05T16:24:01.220185+00:00"
+ },
+ {
+  "name": "Studio Polpo",
+  "url": "https://www.studiopolpo.it/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Roma",
+  "topics": [
+   "editorial",
+   "branding",
+   "motion"
+  ],
+  "note": "Collettivo romano di liberi professionisti che unisce grafica editoriale (libri, riviste, cataloghi d'arte, copertine) a identità visiva e motion design.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 228,
+  "complete": false,
+  "pending": 228,
+  "checked": "2026-12-05T18:34:06.686836+00:00"
+ },
+ {
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 328,
+  "checked": "2026-12-06T00:35:20.106781+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "graphic",
+   "branding",
+   "editorial",
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 274
+ },
+ {
   "name": "PPLB Studio",
   "url": "https://www.pepelabproject.com/",
   "origin": "scoperta",
@@ -470,997 +1462,5 @@
   "complete": true,
   "pending": 0,
   "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Pentagram",
-  "url": "https://www.pentagram.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 328,
-  "checked": "2026-12-06T00:35:20.106781+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "graphic",
-   "branding",
-   "editorial",
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 274
- },
- {
-  "name": "Landor",
-  "url": "https://landor.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 100,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Stati Uniti",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "complete": false,
-  "pending": 93
- },
- {
-  "name": "Bureau Borsche",
-  "url": "https://bureauborsche.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 100,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Germania",
-  "topics": [
-   "graphic",
-   "branding",
-   "editorial",
-   "typography"
-  ],
-  "complete": false,
-  "pending": 60
- },
- {
-  "name": "KesselsKramer",
-  "url": "https://www.kesselskramer.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 506,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Paesi Bassi",
-  "topics": [
-   "adv",
-   "branding",
-   "editorial"
-  ],
-  "complete": false,
-  "pending": 498
- },
- {
-  "name": "Studio Dia",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Patryk Hardziej",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "designer",
-  "country": "Polonia",
-  "topics": [
-   "graphic",
-   "typography"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Neville Brody",
-  "url": "https://www.researchstudios.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 15,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "designer",
-  "country": "Regno Unito",
-  "topics": [
-   "graphic",
-   "typography",
-   "type",
-   "branding",
-   "editorial"
-  ],
-  "complete": true,
-  "pending": 0
- },
- {
-  "name": "Studio FM Milano",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Interbrand",
-  "url": "https://interbrand.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 17,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Stati Uniti",
-  "topics": [
-   "branding"
-  ],
-  "complete": false,
-  "pending": 10
- },
- {
-  "name": "Studio Dumbar",
-  "url": "https://www.studiodumbar.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 79,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Paesi Bassi",
-  "topics": [
-   "branding",
-   "graphic",
-   "motion",
-   "uxui"
-  ],
-  "complete": false,
-  "pending": 39
- },
- {
-  "name": "FIONDA",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Mstudio",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Metodo",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Holbein and Partners",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Wolff Olins",
-  "url": "https://www.wolffolins.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 22,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "complete": false,
-  "pending": 11
- },
- {
-  "name": "Superunion",
-  "url": "https://www.superunion.com/",
-  "status": "errore",
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "branding"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Base Design",
-  "url": "https://base-design.com/",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Belgio",
-  "topics": [
-   "branding",
-   "graphic",
-   "motion"
-  ],
-  "complete": true,
-  "pending": 0
- },
- {
-  "name": "Johnson Banks",
-  "url": "https://johnsonbanks.co.uk/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 86,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "complete": false,
-  "pending": 86
- },
- {
-  "name": "Experimental Jetset",
-  "url": "https://www.experimentaljetset.nl/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 1,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Paesi Bassi",
-  "topics": [
-   "graphic",
-   "typography",
-   "editorial"
-  ],
-  "complete": false,
-  "pending": 1
- },
- {
-  "name": "Sagmeister & Walsh",
-  "url": "https://sagmeisterwalsh.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 3,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Stati Uniti",
-  "topics": [
-   "graphic",
-   "branding",
-   "adv"
-  ],
-  "complete": true,
-  "pending": 0
- },
- {
-  "name": "Why Not Associates",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "graphic",
-   "typography"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Irma Boom",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "designer",
-  "country": "Paesi Bassi",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Koto",
-  "url": "https://koto.studio/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 40,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "branding",
-   "uxui",
-   "motion"
-  ],
-  "complete": false,
-  "pending": 34
- },
- {
-  "name": "Mucho",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Spagna",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Leftloft",
-  "url": "https://www.leftloft.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 49,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [
-   "graphic",
-   "branding",
-   "editorial"
-  ],
-  "complete": false,
-  "pending": 9
- },
- {
-  "name": "Studio Temp",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Tassinari/Vetta",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Migliore+Servetto",
-  "url": "https://www.miglioreservetto.com/",
-  "status": 200,
-  "mode": "feed",
-  "pages": 0,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Studio Azzurro",
-  "url": "https://www.studioazzurro.com/",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [
-   "exhibition",
-   "motion"
-  ],
-  "complete": true,
-  "pending": 0
- },
- {
-  "name": "Atelier Brückner",
-  "url": "https://www.atelier-brueckner.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 29,
-  "checked": "2026-12-05T15:39:51.983395+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Germania",
-  "topics": [
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 28
- },
- {
-  "name": "Ralph Appelbaum Associates",
-  "url": "https://www.raa.com/",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 12,
-  "checked": "2026-12-05T16:24:01.220185+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Stati Uniti",
-  "topics": [
-   "exhibition"
-  ],
-  "complete": true,
-  "pending": 0
- },
- {
-  "name": "Gallagher & Associates",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Stati Uniti",
-  "topics": [
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "Space & Interaction",
-  "url": "",
-  "status": null,
-  "mode": "nessuno",
-  "pages": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Italia",
-  "topics": [
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 0
- },
- {
-  "name": "KINN Studio",
-  "url": "https://kinnstudio.dk/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Danimarca",
-  "city": "",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 16,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Laura Bello Studio",
-  "url": "https://www.laurabellostudio.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Padova",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Atelier DE_VISION",
-  "url": "https://de-vision.hu/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Ungheria",
-  "city": "",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Visch Scenography Design",
-  "url": "https://visch.space/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Svizzera",
-  "city": "Basilea / Zurigo",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "studio neospektiv",
-  "url": "https://neospektiv.de/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Germania",
-  "city": "",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Hiruki Studio",
-  "url": "https://hirukistudio.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Spagna",
-  "city": "Donostia-San Sebastián",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 41,
-  "complete": false,
-  "pending": 1,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Studio ITS",
-  "url": "https://studioits.ch/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Svizzera",
-  "city": "",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 2,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Museographia",
-  "url": "https://www.museographia.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Spagna",
-  "city": "Siviglia",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 40,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "UXUI",
-  "url": "https://uxui.ee/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Estonia",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 3,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "PUOI Studio",
-  "url": "https://puoistudio.nl/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Paesi Bassi",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 20,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Little Studio",
-  "url": "https://little.studio/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "MOST",
-  "url": "https://www.themost.it/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 42,
-  "complete": false,
-  "pending": 2,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Emmaboshi studio",
-  "url": "https://emmaboshi.net/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 33,
-  "complete": false,
-  "pending": 31,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Design Studio Milano",
-  "url": "https://designstudiomilano.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Milano",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "VANTA",
-  "url": "https://digitalvanta.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "nessuno",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Tüpokompanii",
-  "url": "https://www.typokompanii.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Estonia",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 13,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Overtype Foundry",
-  "url": "https://www.overtypefoundry.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 2,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Obrysy Type Studio",
-  "url": "https://obrysy.xyz/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 66,
-  "complete": false,
-  "pending": 60,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "MULU OFFICE",
-  "url": "https://muluoffice.online/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Taiwan",
-  "city": "New Taipei City",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Piccolo studio di editoria e book design fondato da due artisti visivi, che sperimenta su come trasformare le immagini in pagine e ha pubblicato nel 2025 un libro fotografico sul Tokyo Art Book Fair.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Sparks Edition",
-  "url": "https://sparksedition.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Corea del Sud",
-  "city": "Seoul",
-  "topics": [
-   "graphic",
-   "editorial",
-   "branding"
-  ],
-  "note": "Studio di graphic design e arte con un ampio portfolio di libri d'artista, fumetti, riviste e album, con progetti per autori coreani indipendenti.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Soi Books Studio",
-  "url": "https://www.soibooks.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Thailandia",
-  "city": "Bangkok",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Studio di editoria e book design che segue sviluppo editoriale, progetto e produzione, dal fotolibro di strada a serie A6 su artisti indipendenti, fino a un titolo per Rizzoli Universe nel 2025.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 85,
-  "complete": false,
-  "pending": 83,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Gráfion Estúdio Editorial",
-  "url": "https://www.grafion.com.br/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Brasile",
-  "city": "Belo Horizonte",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Studio brasiliano specializzato in design di libri, che cura progetto grafico, copertina, impaginazione e produzione, con un portfolio che mescola libri letterari, scientifici e cataloghi.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 33,
-  "complete": false,
-  "pending": 11,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Studio Polpo",
-  "url": "https://www.studiopolpo.it/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Roma",
-  "topics": [
-   "editorial",
-   "branding",
-   "motion"
-  ],
-  "note": "Collettivo romano di liberi professionisti che unisce grafica editoriale (libri, riviste, cataloghi d'arte, copertine) a identità visiva e motion design.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 228,
-  "complete": false,
-  "pending": 228,
-  "checked": "2026-12-05T18:34:06.686836+00:00"
  }
 ]
