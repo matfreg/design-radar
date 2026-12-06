@@ -1,5 +1,21 @@
 [
  {
+  "id": "4b789b975310476c",
+  "source": "Monocle",
+  "source_type": "magazine",
+  "title": "Christmas-party season is upon us. Let Monocle ring your bell with events in Paris, Zürich and beyond",
+  "link": "https://monocle.com/the-faster-lane/life-of-the-party/",
+  "date": "2026-12-06T00:01:00+00:00",
+  "summary": "And so it began. At 19.30 sharp on Wednesday evening, we all made our way down the lake from our Zürich HQ to the Oxen (home to the Monocle Apartment) in Küsnacht for our company Christmas dinner and the official start of the mini-marathon of parties and markets that takes us right up to 30 […] The post Christmas-party season is upon us. Let Monocle ring your bell with events in Paris, Zürich and ",
+  "image": null,
+  "tags": [],
+  "studios": [],
+  "topics": [
+   "adv"
+  ],
+  "tv": 2
+ },
+ {
   "id": "fb5e886ac2202500",
   "source": "Dezeen",
   "source_type": "portal",
@@ -12,6 +28,34 @@
   "studios": [
    "MOST"
   ],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "a64e72aae56789df",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "House in Sanjo / Tato Architects",
+  "link": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
+  "date": "2026-12-05T17:00:00+00:00",
+  "summary": "House in Sanjo is the renovation of a small machiya, a traditional Kyoto townhouse, facing a lane just 1.9 meters wide in central Kyoto. It occupies a 44-square-meter plot, with about 62 square meters of floor area over two stories. The client lives overseas and plans to use the house as a second home in Kyoto, with the possibility of opening it as a small guesthouse. Because the house would often",
+  "image": null,
+  "tags": [],
+  "studios": [],
+  "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "cca0ab708168f8e8",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "House A / Uso estudio",
+  "link": "https://www.archdaily.com/1189744/house-a-uso-estudio",
+  "date": "2026-12-05T16:00:00+00:00",
+  "summary": "Casa A is the comprehensive renovation of a home that is part of a horizontal property (PH) originally built by a family of Italian immigrants in Saavedra, Buenos Aires—a neighborhood where a low-density residential fabric currently coexists with new buildings resulting from successive changes in zoning regulations.",
+  "image": null,
+  "tags": [],
+  "studios": [],
   "topics": [],
   "tv": 2
  },
@@ -47,6 +91,20 @@
   "tv": 2
  },
  {
+  "id": "c845ba9370b33ac6",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "Odiseo Gastronomic and Leisure Center / Clavel Arquitectos",
+  "link": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
+  "date": "2026-12-05T15:00:00+00:00",
+  "summary": "Odiseo is the result of the desire to create a big urban leisure complex, which wants to become a reference, not only for the city of Murcia, but for the entire southeast region of Spain. Covering a total built area of 15,500 m2, the building houses two restaurants, a nightclub, a performance hall, a casino, and a sports bar, as well as two parking levels underground.",
+  "image": null,
+  "tags": [],
+  "studios": [],
+  "topics": [],
+  "tv": 2
+ },
+ {
   "id": "cb6b268d0f20da41",
   "source": "AD Italia",
   "source_type": "magazine",
@@ -58,6 +116,22 @@
   "tags": [],
   "studios": [],
   "topics": [],
+  "tv": 2
+ },
+ {
+  "id": "f6d89bbe5f97bcad",
+  "source": "ArchDaily",
+  "source_type": "portal",
+  "title": "Studio 4 / Gil Mello Arquitetura",
+  "link": "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
+  "date": "2026-12-05T13:00:00+00:00",
+  "summary": "Studio 4 emerged from the need to create a versatile and personalized workspace for the client. This multifunctional space combines artistic creation, art production, an exhibition area for the artworks, and a meeting space.",
+  "image": null,
+  "tags": [],
+  "studios": [],
+  "topics": [
+   "exhibition"
+  ],
   "tv": 2
  },
  {
@@ -118,6 +192,22 @@
   "topics": [
    "branding"
   ],
+  "tv": 2
+ },
+ {
+  "id": "9677f286844f8a77",
+  "source": "Dezeen",
+  "source_type": "portal",
+  "title": "Eight home interiors that embrace the mood of Aqua Splash",
+  "link": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/",
+  "date": "2026-12-05T10:00:00+00:00",
+  "summary": "This week, Pantone revealed its 2027 colour of the year as Aqua Splash. Our latest lookbook explores residential interiors characterised by similar blue-green hues. Each year, Pantone's trend-forecasting institute selects a colour that it feels captures the spirit of the year ahead. Pantone 14-4812 Aqua Splash is the latest of these selections, chosen for 2027 for […] The post Eight home interiors",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/neurona-loft-sq-1024x1024.jpg",
+  "tags": [],
+  "studios": [
+   "MOST"
+  ],
+  "topics": [],
   "tv": 2
  },
  {
