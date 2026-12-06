@@ -1,5 +1,696 @@
 [
  {
+  "name": "Design Studio Milano",
+  "url": "https://designstudiomilano.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Milano",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "VANTA",
+  "url": "https://digitalvanta.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "uxui"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "nessuno",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Tüpokompanii",
+  "url": "https://www.typokompanii.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Estonia",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 13,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Overtype Foundry",
+  "url": "https://www.overtypefoundry.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 2,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Obrysy Type Studio",
+  "url": "https://obrysy.xyz/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "",
+  "city": "",
+  "topics": [
+   "type",
+   "typography"
+  ],
+  "note": "",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 66,
+  "complete": false,
+  "pending": 48,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "MULU OFFICE",
+  "url": "https://muluoffice.online/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Taiwan",
+  "city": "New Taipei City",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Piccolo studio di editoria e book design fondato da due artisti visivi, che sperimenta su come trasformare le immagini in pagine e ha pubblicato nel 2025 un libro fotografico sul Tokyo Art Book Fair.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Sparks Edition",
+  "url": "https://sparksedition.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Corea del Sud",
+  "city": "Seoul",
+  "topics": [
+   "graphic",
+   "editorial",
+   "branding"
+  ],
+  "note": "Studio di graphic design e arte con un ampio portfolio di libri d'artista, fumetti, riviste e album, con progetti per autori coreani indipendenti.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Soi Books Studio",
+  "url": "https://www.soibooks.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Thailandia",
+  "city": "Bangkok",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio di editoria e book design che segue sviluppo editoriale, progetto e produzione, dal fotolibro di strada a serie A6 su artisti indipendenti, fino a un titolo per Rizzoli Universe nel 2025.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 85,
+  "complete": false,
+  "pending": 80,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Gráfion Estúdio Editorial",
+  "url": "https://www.grafion.com.br/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Brasile",
+  "city": "Belo Horizonte",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio brasiliano specializzato in design di libri, che cura progetto grafico, copertina, impaginazione e produzione, con un portfolio che mescola libri letterari, scientifici e cataloghi.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 33,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Studio Polpo",
+  "url": "https://www.studiopolpo.it/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Roma",
+  "topics": [
+   "editorial",
+   "branding",
+   "motion"
+  ],
+  "note": "Collettivo romano di liberi professionisti che unisce grafica editoriale (libri, riviste, cataloghi d'arte, copertine) a identità visiva e motion design.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 228,
+  "complete": false,
+  "pending": 228,
+  "checked": "2026-12-06T12:42:04.520529+00:00"
+ },
+ {
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com/",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 328,
+  "checked": "2026-12-06T12:42:04.520529+00:00",
+  "origin": "lista",
+  "kind": "studio",
+  "country": "Regno Unito",
+  "topics": [
+   "graphic",
+   "branding",
+   "editorial",
+   "exhibition"
+  ],
+  "complete": false,
+  "pending": 234
+ },
+ {
+  "name": "PPLB Studio",
+  "url": "https://www.pepelabproject.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Toscana",
+  "topics": [
+   "editorial",
+   "branding",
+   "graphic"
+  ],
+  "note": "Piccola realtà toscana che realizza cataloghi d'arte e libri fotografici con tecniche artigianali come collage, rilegature a mano e serigrafia.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 1,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Angelgrafico",
+  "url": "https://angelgrafico.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Spagna",
+  "city": "Alaquàs (Valencia)",
+  "topics": [
+   "editorial",
+   "graphic"
+  ],
+  "note": "Studio valenciano di design editoriale per libri, riviste, cataloghi di mostre e brochure, con un portfolio di progetti culturali locali.",
+  "found": "2026-12-05",
+  "status": "errore",
+  "mode": "nessuno",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Francesca Ricci",
+  "url": "https://www.riccifrancesca.it/",
+  "origin": "scoperta",
+  "kind": "designer",
+  "country": "Italia",
+  "city": "Torino",
+  "topics": [
+   "editorial",
+   "typography"
+  ],
+  "note": "Grafica impaginatrice freelance a Torino che lavora con editori e autori indipendenti su libri, riviste e cataloghi, dalla griglia e dalla scelta dei caratteri fino al file per la stampa.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Rufai Oyinkansola (Oyin)",
+  "url": "https://www.oyin.design/",
+  "origin": "scoperta",
+  "kind": "designer",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Designer indipendente che lavora su strategia di brand, identità visiva e linee guida, con un portfolio presentato come un programma in atti e diversi progetti nuovi in arrivo.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 7,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Studio San",
+  "url": "https://wearestudiosan.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Corea del Sud",
+  "city": "Seoul",
+  "topics": [
+   "branding",
+   "exhibition",
+   "motion"
+  ],
+  "note": "Studio indipendente che collega il sistema di brand alle immagini di campagna, film ed esposizioni, mantenendo la stessa cura da una bustina monodose a una parete espositiva.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "pagina",
+  "pages": 1,
+  "complete": false,
+  "pending": 1,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Roseshaker",
+  "url": "https://roseshaker.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Corea del Sud",
+  "city": "Seoul",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio creativo indipendente che unisce strategia di brand, identità visiva, packaging e art direction per clienti globali, con un sito aggiornato al 2026.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 6,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Lanza Studio",
+  "url": "https://www.lanza.studio/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Messico",
+  "city": "Città del Messico",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio indipendente di branding e packaging, con un portfolio di identità visive per progetti come Tokri, Baus e Taquería La Modelo, e clienti in tutto il mondo.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 14,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Laborlimae",
+  "url": "https://www.laborlimae.biz/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Vicenza",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio di brand design fondato da Elisa Longato, che costruisce identità visive e strategie per startup e PMI, partendo sempre dall'analisi del brand e del contesto competitivo.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 16,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "AVNE Studio",
+  "url": "https://avnestudio.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Italia (sede non specificata)",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio indipendente guidato dai fondatori che prende pochi progetti alla volta, tra identità di brand, campagne e siti web su misura per brand, artisti e hospitality.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "nessuno",
+  "pages": 0,
+  "complete": false,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Courtney Kim Studio",
+  "url": "https://www.courtneykimstudio.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Australia",
+  "city": "Melbourne",
+  "topics": [
+   "branding",
+   "graphic"
+  ],
+  "note": "Studio di brand identity e packaging per brand lifestyle, beauty e wellness, con un portfolio che spazia da pasticcerie a caffè specialty e brand scientifici.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Ambi Criativa",
+  "url": "https://www.ambicriativa.com.br/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Brasile",
+  "city": "San Paolo",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio indipendente di design strategico fondato da tre socie, che unisce branding, design editoriale e UX/UI con scelte visive sempre motivate dalla strategia.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 5,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Andrea Simeoni",
+  "url": "https://www.andreasimeoni.studio/",
+  "origin": "scoperta",
+  "kind": "designer",
+  "country": "Italia",
+  "city": "Santa Lucia di Piave (TV)",
+  "topics": [
+   "uxui",
+   "graphic"
+  ],
+  "note": "Designer indipendente che porta nell'UI/UX e nel web design su misura una ricerca visiva e artistica, a metà tra design e codice.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 1,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Independent Designers",
+  "url": "https://independentdesigners.it/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Italia",
+  "city": "Torino",
+  "topics": [
+   "uxui"
+  ],
+  "note": "Collettivo di professionisti indipendenti che lavora da remoto, dalla UX review alla progettazione di interfacce fino ai prodotti digitali.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 14,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Bento Graphics",
+  "url": "https://bentographics.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Giappone",
+  "city": "Tokyo",
+  "topics": [
+   "branding",
+   "uxui",
+   "graphic"
+  ],
+  "note": "Studio bilingue di Tokyo che unisce identità visiva, illustrazione e UI/UX, con casi studio per aziende tecnologiche e di robotica e AI.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Marcelo Henrique",
+  "url": "https://marcelohenrique.com.br/",
+  "origin": "scoperta",
+  "kind": "designer",
+  "country": "Brasile",
+  "city": "Rio de Janeiro",
+  "topics": [
+   "branding",
+   "editorial",
+   "uxui"
+  ],
+  "note": "Studio individuale di Rio che tiene insieme identità visiva, design editoriale, UI/UX e siti web sotto un unico linguaggio grafico.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 9,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "4080 Studio",
+  "url": "https://4080studio.com/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "India",
+  "city": "Uttarakhand",
+  "topics": [
+   "branding",
+   "uxui"
+  ],
+  "note": "Piccolo studio fondato nel 2023 che progetta e costruisce internamente brand identity, siti e prodotti digitali, lontano dai poli di design indiani più noti.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Estrela Studio",
+  "url": "https://estrela.studio/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Sudafrica",
+  "city": "Città del Capo",
+  "topics": [
+   "branding",
+   "uxui"
+  ],
+  "note": "Studio digitale con radici a Vienna e Città del Capo che unisce product design UX/UI e branding su misura per aziende tech e fintech.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 6,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Contra Studio",
+  "url": "https://www.studiocontra.co/",
+  "origin": "scoperta",
+  "kind": "studio",
+  "country": "Colombia",
+  "city": "Bogotá",
+  "topics": [
+   "uxui",
+   "branding"
+  ],
+  "note": "Studio di design e tecnologia che lavora dall'America Latina su siti, piattaforme e design system per brand che competono a livello internazionale.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 42,
+  "complete": false,
+  "pending": 2,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Eye Magazine",
+  "url": "https://www.eyemagazine.com/",
+  "origin": "scoperta",
+  "kind": "rivista",
+  "country": "Regno Unito",
+  "city": "Londra",
+  "topics": [
+   "graphic",
+   "typography",
+   "editorial",
+   "branding"
+  ],
+  "note": "Rivista trimestrale di critica, storia e cultura visiva del graphic design, con recensioni di libri e saggi. Ha anche un blog online.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 4583,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "TYPE01",
+  "url": "https://type-01.com/",
+  "origin": "scoperta",
+  "kind": "rivista",
+  "country": "Regno Unito",
+  "city": "",
+  "topics": [
+   "type",
+   "typography",
+   "branding",
+   "graphic",
+   "motion"
+  ],
+  "note": "Magazine online del Regno Unito centrato sul type design. Copre anche branding, grafica, digitale, motion e 3D. Pubblica la rivista cartacea TYPEONE.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Grafikmagazin",
+  "url": "https://grafikmagazin.de/",
+  "origin": "scoperta",
+  "kind": "rivista",
+  "country": "Germania",
+  "city": "Monaco di Baviera",
+  "topics": [
+   "graphic",
+   "typography",
+   "branding",
+   "editorial"
+  ],
+  "note": "Rivista tedesca bimestrale di comunicazione visiva (grafica, illustrazione, corporate design, tipografia, carta e stampa). Esiste anche una versione ePaper in inglese.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 16,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "Graphéine – Magazine",
+  "url": "https://grapheine.com/",
+  "origin": "scoperta",
+  "kind": "rivista",
+  "country": "Francia",
+  "city": "Parigi",
+  "topics": [
+   "graphic",
+   "branding",
+   "typography"
+  ],
+  "note": "Sezione magazine dell'agenzia di branding Graphéine, con articoli recenti (2026) su storia del graphic design, tipografia, identità e design sociale.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "sitemap",
+  "pages": 497,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
+  "name": "ICON Magazine",
+  "url": "https://www.iconeye.com/",
+  "origin": "scoperta",
+  "kind": "rivista",
+  "country": "Regno Unito",
+  "city": "Londra",
+  "topics": [
+   "exhibition"
+  ],
+  "note": "Rivista di design e architettura con selezioni di mostre di design in Europa. La parte grafica è marginale.",
+  "found": "2026-12-05",
+  "status": 200,
+  "mode": "feed",
+  "pages": 10,
+  "complete": true,
+  "pending": 0,
+  "checked": "2026-12-06T00:35:20.106781+00:00"
+ },
+ {
   "name": "Landor",
   "url": "https://landor.com/",
   "status": 200,
@@ -771,696 +1462,5 @@
   "complete": false,
   "pending": 30,
   "checked": "2026-12-06T06:48:16.749427+00:00"
- },
- {
-  "name": "Design Studio Milano",
-  "url": "https://designstudiomilano.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Milano",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "VANTA",
-  "url": "https://digitalvanta.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "uxui"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "nessuno",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Tüpokompanii",
-  "url": "https://www.typokompanii.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Estonia",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 13,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Overtype Foundry",
-  "url": "https://www.overtypefoundry.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 2,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Obrysy Type Studio",
-  "url": "https://obrysy.xyz/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "",
-  "city": "",
-  "topics": [
-   "type",
-   "typography"
-  ],
-  "note": "",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 66,
-  "complete": false,
-  "pending": 60,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "MULU OFFICE",
-  "url": "https://muluoffice.online/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Taiwan",
-  "city": "New Taipei City",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Piccolo studio di editoria e book design fondato da due artisti visivi, che sperimenta su come trasformare le immagini in pagine e ha pubblicato nel 2025 un libro fotografico sul Tokyo Art Book Fair.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Sparks Edition",
-  "url": "https://sparksedition.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Corea del Sud",
-  "city": "Seoul",
-  "topics": [
-   "graphic",
-   "editorial",
-   "branding"
-  ],
-  "note": "Studio di graphic design e arte con un ampio portfolio di libri d'artista, fumetti, riviste e album, con progetti per autori coreani indipendenti.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Soi Books Studio",
-  "url": "https://www.soibooks.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Thailandia",
-  "city": "Bangkok",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Studio di editoria e book design che segue sviluppo editoriale, progetto e produzione, dal fotolibro di strada a serie A6 su artisti indipendenti, fino a un titolo per Rizzoli Universe nel 2025.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 85,
-  "complete": false,
-  "pending": 83,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Gráfion Estúdio Editorial",
-  "url": "https://www.grafion.com.br/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Brasile",
-  "city": "Belo Horizonte",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Studio brasiliano specializzato in design di libri, che cura progetto grafico, copertina, impaginazione e produzione, con un portfolio che mescola libri letterari, scientifici e cataloghi.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 33,
-  "complete": false,
-  "pending": 11,
-  "checked": "2026-12-05T16:24:01.220185+00:00"
- },
- {
-  "name": "Studio Polpo",
-  "url": "https://www.studiopolpo.it/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Roma",
-  "topics": [
-   "editorial",
-   "branding",
-   "motion"
-  ],
-  "note": "Collettivo romano di liberi professionisti che unisce grafica editoriale (libri, riviste, cataloghi d'arte, copertine) a identità visiva e motion design.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 228,
-  "complete": false,
-  "pending": 228,
-  "checked": "2026-12-05T18:34:06.686836+00:00"
- },
- {
-  "name": "Pentagram",
-  "url": "https://www.pentagram.com/",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 328,
-  "checked": "2026-12-06T00:35:20.106781+00:00",
-  "origin": "lista",
-  "kind": "studio",
-  "country": "Regno Unito",
-  "topics": [
-   "graphic",
-   "branding",
-   "editorial",
-   "exhibition"
-  ],
-  "complete": false,
-  "pending": 274
- },
- {
-  "name": "PPLB Studio",
-  "url": "https://www.pepelabproject.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Toscana",
-  "topics": [
-   "editorial",
-   "branding",
-   "graphic"
-  ],
-  "note": "Piccola realtà toscana che realizza cataloghi d'arte e libri fotografici con tecniche artigianali come collage, rilegature a mano e serigrafia.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 1,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Angelgrafico",
-  "url": "https://angelgrafico.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Spagna",
-  "city": "Alaquàs (Valencia)",
-  "topics": [
-   "editorial",
-   "graphic"
-  ],
-  "note": "Studio valenciano di design editoriale per libri, riviste, cataloghi di mostre e brochure, con un portfolio di progetti culturali locali.",
-  "found": "2026-12-05",
-  "status": "errore",
-  "mode": "nessuno",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Francesca Ricci",
-  "url": "https://www.riccifrancesca.it/",
-  "origin": "scoperta",
-  "kind": "designer",
-  "country": "Italia",
-  "city": "Torino",
-  "topics": [
-   "editorial",
-   "typography"
-  ],
-  "note": "Grafica impaginatrice freelance a Torino che lavora con editori e autori indipendenti su libri, riviste e cataloghi, dalla griglia e dalla scelta dei caratteri fino al file per la stampa.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Rufai Oyinkansola (Oyin)",
-  "url": "https://www.oyin.design/",
-  "origin": "scoperta",
-  "kind": "designer",
-  "country": "Nigeria",
-  "city": "Lagos",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "note": "Designer indipendente che lavora su strategia di brand, identità visiva e linee guida, con un portfolio presentato come un programma in atti e diversi progetti nuovi in arrivo.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 7,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Studio San",
-  "url": "https://wearestudiosan.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Corea del Sud",
-  "city": "Seoul",
-  "topics": [
-   "branding",
-   "exhibition",
-   "motion"
-  ],
-  "note": "Studio indipendente che collega il sistema di brand alle immagini di campagna, film ed esposizioni, mantenendo la stessa cura da una bustina monodose a una parete espositiva.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "pagina",
-  "pages": 1,
-  "complete": false,
-  "pending": 1,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Roseshaker",
-  "url": "https://roseshaker.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Corea del Sud",
-  "city": "Seoul",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "note": "Studio creativo indipendente che unisce strategia di brand, identità visiva, packaging e art direction per clienti globali, con un sito aggiornato al 2026.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 6,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Lanza Studio",
-  "url": "https://www.lanza.studio/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Messico",
-  "city": "Città del Messico",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "note": "Studio indipendente di branding e packaging, con un portfolio di identità visive per progetti come Tokri, Baus e Taquería La Modelo, e clienti in tutto il mondo.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 14,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Laborlimae",
-  "url": "https://www.laborlimae.biz/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Vicenza",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "note": "Studio di brand design fondato da Elisa Longato, che costruisce identità visive e strategie per startup e PMI, partendo sempre dall'analisi del brand e del contesto competitivo.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 16,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "AVNE Studio",
-  "url": "https://avnestudio.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Italia (sede non specificata)",
-  "topics": [
-   "branding",
-   "editorial",
-   "uxui"
-  ],
-  "note": "Studio indipendente guidato dai fondatori che prende pochi progetti alla volta, tra identità di brand, campagne e siti web su misura per brand, artisti e hospitality.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "nessuno",
-  "pages": 0,
-  "complete": false,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Courtney Kim Studio",
-  "url": "https://www.courtneykimstudio.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Australia",
-  "city": "Melbourne",
-  "topics": [
-   "branding",
-   "graphic"
-  ],
-  "note": "Studio di brand identity e packaging per brand lifestyle, beauty e wellness, con un portfolio che spazia da pasticcerie a caffè specialty e brand scientifici.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Ambi Criativa",
-  "url": "https://www.ambicriativa.com.br/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Brasile",
-  "city": "San Paolo",
-  "topics": [
-   "branding",
-   "editorial",
-   "uxui"
-  ],
-  "note": "Studio indipendente di design strategico fondato da tre socie, che unisce branding, design editoriale e UX/UI con scelte visive sempre motivate dalla strategia.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 5,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Andrea Simeoni",
-  "url": "https://www.andreasimeoni.studio/",
-  "origin": "scoperta",
-  "kind": "designer",
-  "country": "Italia",
-  "city": "Santa Lucia di Piave (TV)",
-  "topics": [
-   "uxui",
-   "graphic"
-  ],
-  "note": "Designer indipendente che porta nell'UI/UX e nel web design su misura una ricerca visiva e artistica, a metà tra design e codice.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 1,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Independent Designers",
-  "url": "https://independentdesigners.it/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Italia",
-  "city": "Torino",
-  "topics": [
-   "uxui"
-  ],
-  "note": "Collettivo di professionisti indipendenti che lavora da remoto, dalla UX review alla progettazione di interfacce fino ai prodotti digitali.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 14,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Bento Graphics",
-  "url": "https://bentographics.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Giappone",
-  "city": "Tokyo",
-  "topics": [
-   "branding",
-   "uxui",
-   "graphic"
-  ],
-  "note": "Studio bilingue di Tokyo che unisce identità visiva, illustrazione e UI/UX, con casi studio per aziende tecnologiche e di robotica e AI.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Marcelo Henrique",
-  "url": "https://marcelohenrique.com.br/",
-  "origin": "scoperta",
-  "kind": "designer",
-  "country": "Brasile",
-  "city": "Rio de Janeiro",
-  "topics": [
-   "branding",
-   "editorial",
-   "uxui"
-  ],
-  "note": "Studio individuale di Rio che tiene insieme identità visiva, design editoriale, UI/UX e siti web sotto un unico linguaggio grafico.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 9,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "4080 Studio",
-  "url": "https://4080studio.com/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "India",
-  "city": "Uttarakhand",
-  "topics": [
-   "branding",
-   "uxui"
-  ],
-  "note": "Piccolo studio fondato nel 2023 che progetta e costruisce internamente brand identity, siti e prodotti digitali, lontano dai poli di design indiani più noti.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Estrela Studio",
-  "url": "https://estrela.studio/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Sudafrica",
-  "city": "Città del Capo",
-  "topics": [
-   "branding",
-   "uxui"
-  ],
-  "note": "Studio digitale con radici a Vienna e Città del Capo che unisce product design UX/UI e branding su misura per aziende tech e fintech.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 6,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Contra Studio",
-  "url": "https://www.studiocontra.co/",
-  "origin": "scoperta",
-  "kind": "studio",
-  "country": "Colombia",
-  "city": "Bogotá",
-  "topics": [
-   "uxui",
-   "branding"
-  ],
-  "note": "Studio di design e tecnologia che lavora dall'America Latina su siti, piattaforme e design system per brand che competono a livello internazionale.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 42,
-  "complete": false,
-  "pending": 2,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Eye Magazine",
-  "url": "https://www.eyemagazine.com/",
-  "origin": "scoperta",
-  "kind": "rivista",
-  "country": "Regno Unito",
-  "city": "Londra",
-  "topics": [
-   "graphic",
-   "typography",
-   "editorial",
-   "branding"
-  ],
-  "note": "Rivista trimestrale di critica, storia e cultura visiva del graphic design, con recensioni di libri e saggi. Ha anche un blog online.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 4583,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "TYPE01",
-  "url": "https://type-01.com/",
-  "origin": "scoperta",
-  "kind": "rivista",
-  "country": "Regno Unito",
-  "city": "",
-  "topics": [
-   "type",
-   "typography",
-   "branding",
-   "graphic",
-   "motion"
-  ],
-  "note": "Magazine online del Regno Unito centrato sul type design. Copre anche branding, grafica, digitale, motion e 3D. Pubblica la rivista cartacea TYPEONE.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Grafikmagazin",
-  "url": "https://grafikmagazin.de/",
-  "origin": "scoperta",
-  "kind": "rivista",
-  "country": "Germania",
-  "city": "Monaco di Baviera",
-  "topics": [
-   "graphic",
-   "typography",
-   "branding",
-   "editorial"
-  ],
-  "note": "Rivista tedesca bimestrale di comunicazione visiva (grafica, illustrazione, corporate design, tipografia, carta e stampa). Esiste anche una versione ePaper in inglese.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 16,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "Graphéine – Magazine",
-  "url": "https://grapheine.com/",
-  "origin": "scoperta",
-  "kind": "rivista",
-  "country": "Francia",
-  "city": "Parigi",
-  "topics": [
-   "graphic",
-   "branding",
-   "typography"
-  ],
-  "note": "Sezione magazine dell'agenzia di branding Graphéine, con articoli recenti (2026) su storia del graphic design, tipografia, identità e design sociale.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "sitemap",
-  "pages": 497,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
- },
- {
-  "name": "ICON Magazine",
-  "url": "https://www.iconeye.com/",
-  "origin": "scoperta",
-  "kind": "rivista",
-  "country": "Regno Unito",
-  "city": "Londra",
-  "topics": [
-   "exhibition"
-  ],
-  "note": "Rivista di design e architettura con selezioni di mostre di design in Europa. La parte grafica è marginale.",
-  "found": "2026-12-05",
-  "status": 200,
-  "mode": "feed",
-  "pages": 10,
-  "complete": true,
-  "pending": 0,
-  "checked": "2026-12-06T00:35:20.106781+00:00"
  }
 ]
